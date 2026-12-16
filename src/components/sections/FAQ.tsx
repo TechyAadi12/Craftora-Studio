@@ -7,7 +7,7 @@ import { FadeUp } from "@/components/ui/MotionPrimitives";
 
 export const FAQ: React.FC = () => {
   return (
-    <section id="faq" className="py-20 sm:py-24 bg-white">
+    <section id="faq" className="py-20 sm:py-24 bg-gradient-to-b from-[#F8FAFC] to-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <FadeUp className="text-center max-w-2xl mx-auto mb-12">
           <span className="inline-block text-xs font-bold uppercase tracking-widest text-blue-600 mb-3">

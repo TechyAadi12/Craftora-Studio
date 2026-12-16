@@ -37,16 +37,20 @@ export const Hero: React.FC = () => {
   return (
     <section
       id="hero"
-      className="relative overflow-hidden bg-[#F8FAFC] pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-200/70"
+      className="relative overflow-hidden bg-gradient-to-b from-[#F8FAFC] via-[#EFF6FF]/45 to-[#F8FAFC] pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-24 border-b border-slate-200/70"
     >
-      {/* Subtle architectural dot-grid & restrained radial glow */}
+      {/* Subtle architectural dot-grid with smooth radial fade */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-[radial-gradient(#CBD5E1_1px,transparent_1px)] [background-size:24px_24px] opacity-40 pointer-events-none"
+        className="absolute inset-0 bg-[radial-gradient(#CBD5E1_1px,transparent_1px)] [background-size:24px_24px] opacity-45 [mask-image:radial-gradient(ellipse_80%_75%_at_50%_40%,#000_55%,transparent_100%)] pointer-events-none"
       />
       <div
         aria-hidden="true"
-        className="absolute -top-32 right-0 w-[560px] h-[560px] rounded-full bg-blue-100/50 blur-3xl pointer-events-none"
+        className="absolute -top-36 right-[-4%] w-[580px] h-[580px] rounded-full bg-blue-200/40 blur-3xl pointer-events-none"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute -bottom-32 -left-24 w-[460px] h-[460px] rounded-full bg-indigo-100/50 blur-3xl pointer-events-none"
       />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

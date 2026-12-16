@@ -58,8 +58,15 @@ export const About: React.FC = () => {
   const { navigateToEnquiry } = useEnquiry();
 
   return (
-    <section id="about" className="py-20 sm:py-24 bg-[#F8FAFC] border-b border-slate-200/80">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+    <section
+      id="about"
+      className="relative overflow-hidden py-20 sm:py-24 bg-gradient-to-b from-[#F1F5F9] via-[#F1F5F9] to-[#E2E8F0]/50 border-b border-slate-200/80"
+    >
+      <div
+        aria-hidden="true"
+        className="absolute -top-24 right-[-6%] w-[500px] h-[500px] rounded-full bg-blue-100/55 blur-3xl pointer-events-none"
+      />
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
         {/* Top Introduction + Mission & Vision */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <FadeUp className="lg:col-span-6 space-y-5">

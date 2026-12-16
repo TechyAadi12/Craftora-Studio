@@ -10,8 +10,15 @@ export const Services: React.FC = () => {
   const { navigateToEnquiry } = useEnquiry();
 
   return (
-    <section id="services" className="py-20 sm:py-24 bg-white border-b border-slate-200/80">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section
+      id="services"
+      className="relative overflow-hidden py-20 sm:py-24 bg-gradient-to-b from-white via-[#F8FAFC]/80 to-white border-b border-slate-200/80"
+    >
+      <div
+        aria-hidden="true"
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[320px] rounded-full bg-blue-50/70 blur-3xl pointer-events-none"
+      />
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <FadeUp className="max-w-2xl mb-12 sm:mb-16">
           <span className="inline-block text-xs font-bold uppercase tracking-widest text-blue-600 mb-3">
             Our Core Services

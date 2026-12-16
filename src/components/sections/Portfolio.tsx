@@ -36,8 +36,15 @@ export const Portfolio: React.FC = () => {
   };
 
   return (
-    <section id="portfolio" className="py-20 sm:py-24 bg-white border-b border-slate-200/80">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section
+      id="portfolio"
+      className="relative overflow-hidden py-20 sm:py-24 bg-gradient-to-b from-white via-[#F8FAFC] to-[#EFF6FF]/60 border-b border-slate-200/80"
+    >
+      <div
+        aria-hidden="true"
+        className="absolute bottom-0 left-[-5%] w-[460px] h-[460px] rounded-full bg-blue-100/35 blur-3xl pointer-events-none"
+      />
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12">
           <FadeUp className="max-w-2xl">
             <span className="inline-block text-xs font-bold uppercase tracking-widest text-blue-600 mb-3">
