@@ -3,6 +3,7 @@ import { ServiceItem } from "@/types";
 export const servicesData: ServiceItem[] = [
   {
     id: "website-development",
+    slug: "web-development",
     number: "01",
     title: "Website Development",
     shortDescription:
@@ -22,6 +23,7 @@ export const servicesData: ServiceItem[] = [
   },
   {
     id: "seo-optimization",
+    slug: "seo-services",
     number: "02",
     title: "SEO Optimization",
     shortDescription:
@@ -42,6 +44,7 @@ export const servicesData: ServiceItem[] = [
   },
   {
     id: "social-media-management",
+    slug: "social-media-management",
     number: "03",
     title: "Social Media Management",
     shortDescription:
@@ -62,6 +65,7 @@ export const servicesData: ServiceItem[] = [
   },
   {
     id: "business-software-solutions",
+    slug: "business-automation",
     number: "04",
     title: "Business Software Solutions",
     shortDescription:

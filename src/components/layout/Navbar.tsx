@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useState, useEffect, useCallback } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { siteConfig } from "@/config/site";
 import { useEnquiry } from "@/context/EnquiryContext";
 import { BrandLogo } from "@/components/ui/BrandLogo";
@@ -8,6 +10,7 @@ import { MobileMenu } from "@/components/layout/MobileMenu";
 import { Menu, X, ArrowRight } from "lucide-react";
 
 export const Navbar: React.FC = () => {
+  const router = useRouter();
   const { navigateToEnquiry } = useEnquiry();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -49,12 +52,16 @@ export const Navbar: React.FC = () => {
   }, []);
 
   const handleNavClick = useCallback((href: string) => {
+    if (window.location.pathname !== "/") {
+      router.push(`/${href}`);
+      return;
+    }
     const targetId = href.replace("#", "");
     const el = document.getElementById(targetId);
     if (el) {
       el.scrollIntoView({ behavior: "smooth", block: "start" });
     }
-  }, []);
+  }, [router]);
 
   return (
     <header
@@ -66,18 +73,13 @@ export const Navbar: React.FC = () => {
     >
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 flex items-center justify-between gap-4">
         {/* Brand Logo */}
-        <a
-          href="#hero"
-          onClick={(e) => {
-            e.preventDefault();
-            handleNavClick("#hero");
-            setIsMobileMenuOpen(false);
-          }}
+        <Link
+          href="/"
           aria-label="Craftora Studio Home"
           className="focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600 rounded-lg"
         >
           <BrandLogo variant="dark" />
-        </a>
+        </Link>
 
         {/* Desktop Links */}
         <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-1">
@@ -108,7 +110,13 @@ export const Navbar: React.FC = () => {
         <div className="flex items-center gap-3">
           <button
             type="button"
-            onClick={() => navigateToEnquiry(undefined, "navbar_get_started")}
+            onClick={() => {
+              if (window.location.pathname !== "/") {
+                router.push("/#contact");
+              } else {
+                navigateToEnquiry(undefined, "navbar_get_started");
+              }
+            }}
             className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm shadow-blue-600/20 transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
           >
             <span>Get Started</span>
@@ -133,7 +141,13 @@ export const Navbar: React.FC = () => {
           activeSection={activeSection}
           onClose={() => setIsMobileMenuOpen(false)}
           onNavigate={handleNavClick}
-          onGetStarted={() => navigateToEnquiry(undefined, "mobile_navbar_get_started")}
+          onGetStarted={() => {
+            if (window.location.pathname !== "/") {
+              router.push("/#contact");
+            } else {
+              navigateToEnquiry(undefined, "mobile_navbar_get_started");
+            }
+          }}
         />
       </div>
     </header>

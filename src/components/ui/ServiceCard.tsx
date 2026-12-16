@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { ServiceItem } from "@/types";
 import { Globe, TrendingUp, Share2, Cpu, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
@@ -79,15 +80,24 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, onSelectServi
         </div>
       </div>
 
-      {/* CTA Button */}
-      <button
-        type="button"
-        onClick={() => onSelectService(service.title)}
-        className="w-full flex items-center justify-between px-4 py-3 rounded-xl bg-slate-50 hover:bg-blue-600 text-slate-900 hover:text-white font-semibold text-sm border border-slate-200 hover:border-blue-600 transition-all duration-200 group/btn cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
-      >
-        <span>{service.ctaText}</span>
-        <ArrowUpRight className="w-4 h-4 text-slate-500 group-hover/btn:text-white group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
-      </button>
+      {/* CTA Links */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+        <Link
+          href={`/services/${service.slug}`}
+          className="flex items-center justify-between px-4 py-3 rounded-xl bg-white text-slate-700 hover:text-blue-700 font-semibold text-sm border border-slate-200 hover:border-blue-300 transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+        >
+          <span>View Service</span>
+          <ArrowUpRight className="w-4 h-4" />
+        </Link>
+        <button
+          type="button"
+          onClick={() => onSelectService(service.title)}
+          className="flex items-center justify-between px-4 py-3 rounded-xl bg-slate-50 hover:bg-blue-600 text-slate-900 hover:text-white font-semibold text-sm border border-slate-200 hover:border-blue-600 transition-all duration-200 group/btn cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+        >
+          <span>{service.ctaText}</span>
+          <ArrowUpRight className="w-4 h-4 text-slate-500 group-hover/btn:text-white group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
+        </button>
+      </div>
     </article>
   );
 };

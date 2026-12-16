@@ -1,34 +1,20 @@
 "use client";
 
-import React, { useState, useEffect, useSyncExternalStore } from "react";
+import React, { useSyncExternalStore } from "react";
+import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import { servicesData } from "@/config/services";
-import { useEnquiry } from "@/context/EnquiryContext";
 import { getFloatingWhatsAppUrl } from "@/lib/whatsapp";
 import { trackEvent } from "@/lib/analytics";
 import { BrandLogo } from "@/components/ui/BrandLogo";
-import { Mail, MapPin, ArrowUp, MessageSquare, Phone, X } from "lucide-react";
-
-type LegalDocType = "privacy" | "terms" | null;
+import { Mail, MapPin, ArrowUp, MessageSquare, Phone } from "lucide-react";
 
 const emptySubscribe = () => () => {};
 const getClientYear = () => new Date().getFullYear();
 const getServerYear = () => 2026;
 
 export const Footer: React.FC = () => {
-  const { navigateToEnquiry } = useEnquiry();
   const year = useSyncExternalStore(emptySubscribe, getClientYear, getServerYear);
-  const [legalModal, setLegalModal] = useState<LegalDocType>(null);
-
-  useEffect(() => {
-    if (!legalModal) return;
-    const handleEsc = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setLegalModal(null);
-    };
-    window.addEventListener("keydown", handleEsc);
-    return () => window.removeEventListener("keydown", handleEsc);
-  }, [legalModal]);
-
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -41,16 +27,12 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8 pb-12 border-b border-slate-800/90">
           {/* Column 1: Brand */}
           <div className="space-y-4">
-            <a
-              href="#hero"
-              onClick={(e) => {
-                e.preventDefault();
-                scrollToTop();
-              }}
+            <Link
+              href="/"
               className="inline-block focus-visible:outline-2 focus-visible:outline-blue-500 rounded-lg"
             >
               <BrandLogo variant="light" />
-            </a>
+            </Link>
             <p className="text-sm text-slate-400 leading-relaxed">
               {siteConfig.description}
             </p>
@@ -67,21 +49,21 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2.5 text-sm">
               {siteConfig.navLinks.map((link) => (
                 <li key={link.id}>
-                  <a
-                    href={link.href}
+                  <Link
+                    href={`/${link.href}`}
                     className="text-slate-400 hover:text-white transition-colors inline-block py-0.5"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
               <li>
-                <a
-                  href="#faq"
+                <Link
+                  href="/#faq"
                   className="text-slate-400 hover:text-white transition-colors inline-block py-0.5"
                 >
                   FAQ
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -94,13 +76,12 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2.5 text-sm">
               {servicesData.map((svc) => (
                 <li key={svc.id}>
-                  <button
-                    type="button"
-                    onClick={() => navigateToEnquiry(svc.title, "footer_service_link")}
-                    className="text-slate-400 hover:text-white transition-colors text-left cursor-pointer py-0.5"
+                  <Link
+                    href={`/services/${svc.slug}`}
+                    className="text-slate-400 hover:text-white transition-colors inline-block py-0.5"
                   >
                     {svc.title}
-                  </button>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -215,20 +196,18 @@ export const Footer: React.FC = () => {
           </p>
 
           <div className="flex flex-wrap items-center gap-5">
-            <button
-              type="button"
-              onClick={() => setLegalModal("privacy")}
+            <Link
+              href="/privacy-policy"
               className="hover:text-white transition-colors cursor-pointer"
             >
               Privacy Policy
-            </button>
-            <button
-              type="button"
-              onClick={() => setLegalModal("terms")}
+            </Link>
+            <Link
+              href="/terms"
               className="hover:text-white transition-colors cursor-pointer"
             >
               Terms &amp; Conditions
-            </button>
+            </Link>
             <button
               type="button"
               onClick={scrollToTop}
@@ -242,71 +221,6 @@ export const Footer: React.FC = () => {
         </div>
       </div>
 
-      {/* Lightweight Frontend Legal Modal */}
-      {legalModal && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="legal-modal-title"
-          onClick={() => setLegalModal(null)}
-        >
-          <div
-            className="w-full max-w-xl bg-white text-slate-900 rounded-2xl border border-slate-200 shadow-2xl overflow-hidden"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200">
-              <h3 id="legal-modal-title" className="text-lg font-bold text-slate-900">
-                {legalModal === "privacy" ? "Privacy Policy" : "Terms & Conditions"}
-              </h3>
-              <button
-                type="button"
-                onClick={() => setLegalModal(null)}
-                aria-label="Close legal modal"
-                className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 hover:text-slate-900 cursor-pointer"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-            <div className="p-6 text-sm text-slate-600 space-y-3 leading-relaxed max-h-[70vh] overflow-y-auto">
-              {legalModal === "privacy" ? (
-                <>
-                  <p>
-                    <strong>Zero Server Storage:</strong> Craftora Studio&apos;s website operates
-                    entirely as a frontend experience. Information entered into the enquiry form is
-                    formatted locally in your browser solely to prefill your WhatsApp message.
-                  </p>
-                  <p>
-                    We do not store, log, or sell enquiry submissions on a backend database. When
-                    you choose to initiate a chat on WhatsApp, your communication is governed by
-                    WhatsApp&apos;s privacy terms.
-                  </p>
-                  <p>
-                    If optional privacy-compliant analytics are enabled, only aggregate traffic
-                    interactions are measured without storing personal form fields.
-                  </p>
-                </>
-              ) : (
-                <>
-                  <p>
-                    <strong>Project Scope &amp; Ownership:</strong> All website development, SEO,
-                    social media, and custom software engagements are delivered against an agreed
-                    written scope, milestone schedule, and transparent quotation.
-                  </p>
-                  <p>
-                    Upon full milestone settlement, clients receive complete ownership of their
-                    custom source code and deliverables as specified in the project agreement.
-                  </p>
-                  <p>
-                    Portfolio items displayed on this site showcase live websites and applications
-                    developed by Craftora Studio to illustrate our design and engineering standards.
-                  </p>
-                </>
-              )}
-            </div>
-          </div>
-        </div>
-      )}
     </footer>
   );
 };
