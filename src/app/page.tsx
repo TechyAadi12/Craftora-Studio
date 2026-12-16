@@ -1,5 +1,6 @@
 import { siteConfig } from "@/config/site";
 import { servicesData } from "@/config/services";
+import { projectsData } from "@/config/projects";
 import { faqData } from "@/config/content";
 import { EnquiryProvider } from "@/context/EnquiryContext";
 import { Navbar } from "@/components/layout/Navbar";
@@ -21,7 +22,12 @@ export default function Home() {
         "@id": `${siteConfig.url}/#organization`,
         name: siteConfig.name,
         url: siteConfig.url,
+        logo: {
+          "@type": "ImageObject",
+          url: `${siteConfig.url}/icon.svg`
+        },
         email: siteConfig.email,
+        telephone: siteConfig.displayPhone,
         description: siteConfig.description,
         areaServed: siteConfig.primaryMarkets.map((market) => ({
           "@type": "Country",
@@ -41,8 +47,27 @@ export default function Home() {
         url: siteConfig.url,
         name: siteConfig.name,
         description: siteConfig.description,
+        inLanguage: "en",
         publisher: {
           "@id": `${siteConfig.url}/#organization`
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${siteConfig.url}/#webpage`,
+        url: siteConfig.url,
+        name: "Craftora Studio | Website Development, SEO & Software Agency",
+        description: siteConfig.description,
+        inLanguage: "en",
+        isPartOf: {
+          "@id": `${siteConfig.url}/#website`
+        },
+        about: {
+          "@id": `${siteConfig.url}/#service`
+        },
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: `${siteConfig.url}/opengraph-image`
         }
       },
       {
@@ -50,11 +75,28 @@ export default function Home() {
         "@id": `${siteConfig.url}/#service`,
         name: siteConfig.name,
         url: siteConfig.url,
+        image: `${siteConfig.url}/opengraph-image`,
+        email: siteConfig.email,
+        telephone: siteConfig.displayPhone,
         description: siteConfig.description,
         provider: {
           "@id": `${siteConfig.url}/#organization`
         },
-        areaServed: siteConfig.primaryMarkets,
+        areaServed: siteConfig.primaryMarkets.map((market) => ({
+          "@type": "Country",
+          name: market
+        })),
+        serviceType: servicesData.map((service) => service.title),
+        knowsAbout: [
+          "Website Development",
+          "Next.js Development",
+          "Ecommerce Website Development",
+          "Technical SEO Optimization",
+          "Local SEO",
+          "Social Media Management",
+          "Custom Business Software Development",
+          "Business Process Automation"
+        ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Digital Solutions & Creative Technology Services",
@@ -63,10 +105,30 @@ export default function Home() {
             itemOffered: {
               "@type": "Service",
               name: service.title,
-              description: service.shortDescription
+              description: service.shortDescription,
+              serviceOutput: service.deliverables.join(", ")
             }
           }))
         }
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${siteConfig.url}/#portfolio`,
+        name: "Selected Work & Digital Experiences",
+        itemListElement: projectsData.map((project, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          item: {
+            "@type": "CreativeWork",
+            name: project.name,
+            description: project.description,
+            url: project.liveUrl,
+            genre: project.category,
+            creator: {
+              "@id": `${siteConfig.url}/#organization`
+            }
+          }
+        }))
       },
       {
         "@type": "FAQPage",

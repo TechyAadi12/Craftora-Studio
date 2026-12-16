@@ -31,11 +31,13 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Craftora Studio | Digital Solutions & Creative Technology Agency",
+    default: "Craftora Studio | Website Development, SEO & Software Agency",
     template: "%s | Craftora Studio"
   },
   description:
-    "Craftora Studio helps businesses in India and worldwide grow with high-performance website development, technical SEO optimization, social media management, and custom business software solutions.",
+    "Craftora Studio is a digital solutions agency in India offering website development, technical SEO, social media management & custom business software worldwide.",
+  applicationName: siteConfig.name,
+  category: "Technology & Digital Agency",
   keywords: [
     "digital solutions agency",
     "website development services",
@@ -58,18 +60,22 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/"
   },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined
+  },
   openGraph: {
     type: "website",
     locale: "en_IN",
+    alternateLocale: ["en_US", "en_GB", "en_AU", "en_CA"],
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "Craftora Studio | Digital Solutions & Creative Technology Agency",
+    title: "Craftora Studio | Website Development, SEO & Software Agency",
     description:
       "Modern website development, strategic SEO, social media management, and bespoke business software solutions for ambitious businesses in India and global markets."
   },
   twitter: {
     card: "summary_large_image",
-    title: "Craftora Studio | Digital Solutions & Creative Technology Agency",
+    title: "Craftora Studio | Website Development, SEO & Software Agency",
     description:
       "High-performance websites, strategic SEO, social media management, and custom business software built around your business goals."
   },

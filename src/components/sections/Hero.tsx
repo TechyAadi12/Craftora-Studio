@@ -188,9 +188,9 @@ export const Hero: React.FC = () => {
                         <span className="text-[10px] font-semibold uppercase tracking-wider text-blue-300">
                           Unified Digital Stack
                         </span>
-                        <h2 className="text-base sm:text-lg font-bold mt-1">
+                        <p className="font-display text-base sm:text-lg font-bold mt-1">
                           Web, Search &amp; Business Operations
-                        </h2>
+                        </p>
                         <p className="text-xs text-slate-300 mt-1 max-w-xs">
                           Modular architecture tailored for conversions, organic visibility, and
                           workflow automation.
