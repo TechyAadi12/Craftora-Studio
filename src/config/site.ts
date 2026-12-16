@@ -16,9 +16,9 @@ export const siteConfig = {
     gtmId: process.env.NEXT_PUBLIC_GTM_ID || ""
   },
   socialLinks: {
-    instagram: "https://instagram.com",
+    instagram: "https://www.instagram.com/craftoraofficial_/",
     linkedin: "https://linkedin.com",
-    facebook: "https://facebook.com"
+    github: "https://github.com/TechyAadi12"
   },
   navLinks: [
     { label: "Home", href: "#hero", id: "hero" },
