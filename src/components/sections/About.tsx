@@ -107,7 +107,7 @@ export const About: React.FC = () => {
               </div>
               <h3 className="text-lg font-bold text-slate-900 mb-2">Our Mission</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                To equip growing businesses in Tier 1–3 cities and global markets with accessible,
+                To equip growing businesses across Indian Tier 1–3 cities with accessible,
                 high-performing digital infrastructure that strengthens customer trust and simplifies
                 daily operations.
               </p>

@@ -6,6 +6,7 @@ export interface ValidationErrors {
   phone?: string;
   service?: string;
   budget?: string;
+  market?: string;
   projectDescription?: string;
   preferredContact?: string;
 }
@@ -25,10 +26,14 @@ export function validateEnquiryForm(data: EnquiryFormData): {
     errors.email = "Please provide a valid email address.";
   }
 
-  // Digits count check (at least 7 digits for international/national phone numbers)
+  // Digits count check for Indian mobile and national phone numbers
   const digitsOnly = data.phone.replace(/\D/g, "");
-  if (!data.phone || digitsOnly.length < 7) {
-    errors.phone = "Please enter a valid phone number with country code.";
+  if (!data.phone || digitsOnly.length < 10 || digitsOnly.length > 13) {
+    errors.phone = "Please enter a valid 10-digit Indian mobile number.";
+  }
+
+  if (!data.market || data.market.trim() === "") {
+    errors.market = "Please select your Indian city or market.";
   }
 
   if (!data.service || data.service.trim() === "") {

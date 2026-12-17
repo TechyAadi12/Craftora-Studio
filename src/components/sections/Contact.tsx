@@ -120,7 +120,7 @@ export const Contact: React.FC = () => {
                     Serving Markets
                   </p>
                   <p className="text-sm text-slate-300 mt-0.5">
-                    India (Tier 1, 2 &amp; 3 Cities) &bull; US, UK, Canada, Australia
+                    India — Tier 1, 2 &amp; 3 Cities
                   </p>
                 </div>
               </div>

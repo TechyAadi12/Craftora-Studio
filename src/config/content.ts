@@ -11,7 +11,7 @@ export const faqData: FAQItem[] = [
     id: "india-cities",
     question: "Which cities in India do you serve?",
     answer:
-      "We work with businesses across India, including Lucknow, Prayagraj, Varanasi, Kanpur, Indore, Jaipur, Patna, Agra, Meerut, Gorakhpur, and other Tier 1, Tier 2, and emerging markets. We also support approved international client engagements."
+      "We work with businesses across India, including Lucknow, Prayagraj, Varanasi, Kanpur, Indore, Jaipur, Patna, Agra, Meerut, Gorakhpur, and other Tier 1, Tier 2, and emerging Indian markets."
   },
   {
     id: "website-cost",
@@ -30,12 +30,6 @@ export const faqData: FAQItem[] = [
     question: "Do you provide website maintenance?",
     answer:
       "Yes. We offer reliable ongoing maintenance packages that cover speed monitoring, security patches, regular content refreshes, framework updates, uptime assurance, and technical assistance so your digital presence remains flawless."
-  },
-  {
-    id: "international-clients",
-    question: "Can you work with international clients?",
-    answer:
-      "Absolutely. We collaborate seamlessly with businesses worldwide, including clients in the United States, United Kingdom, Canada, Australia, and the Middle East. We accommodate multiple time zones, offer structured milestone schedules, and provide asynchronous communication via WhatsApp and email."
   },
   {
     id: "custom-software",

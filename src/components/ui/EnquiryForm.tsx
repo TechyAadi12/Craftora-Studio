@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { siteConfig } from "@/config/site";
-import { CurrencyCode, EnquiryFormData } from "@/types";
+import { EnquiryFormData } from "@/types";
 import { useEnquiry } from "@/context/EnquiryContext";
 import { validateEnquiryForm, ValidationErrors } from "@/lib/validations";
 import { buildWhatsAppMessage, generateWhatsAppUrl } from "@/lib/whatsapp";
@@ -16,13 +16,12 @@ interface EnquiryFormProps {
 export const EnquiryForm: React.FC<EnquiryFormProps> = ({ preselectedService }) => {
   const { selectedService, setSelectedService } = useEnquiry();
   const activeService = selectedService || preselectedService || siteConfig.servicesList[0];
-  const [currency, setCurrency] = useState<CurrencyCode>("INR");
-
   const [formData, setFormData] = useState<Omit<EnquiryFormData, "service">>({
     fullName: "",
     email: "",
     phone: "",
     companyName: "",
+    market: "",
     budget: siteConfig.budgetOptionsByCurrency.INR[1],
     projectDescription: "",
     preferredContact: siteConfig.preferredContactMethods[0]
@@ -31,14 +30,6 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({ preselectedService }) 
   const [errors, setErrors] = useState<ValidationErrors>({});
   const [isOpeningWhatsApp, setIsOpeningWhatsApp] = useState(false);
   const [preparedWhatsAppUrl, setPreparedWhatsAppUrl] = useState<string | null>(null);
-
-  const handleCurrencyChange = (nextCurrency: CurrencyCode) => {
-    setCurrency(nextCurrency);
-    setFormData((prev) => ({
-      ...prev,
-      budget: siteConfig.budgetOptionsByCurrency[nextCurrency][1]
-    }));
-  };
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>
@@ -90,7 +81,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({ preselectedService }) 
     }, 1000);
   };
 
-  const activeBudgetOptions = siteConfig.budgetOptionsByCurrency[currency];
+  const activeBudgetOptions = siteConfig.budgetOptionsByCurrency.INR;
 
   return (
     <div className="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200 shadow-xl shadow-slate-200/50">
@@ -177,7 +168,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({ preselectedService }) 
               autoComplete="tel"
               value={formData.phone}
               onChange={handleChange}
-              placeholder="+91 XXXXX XXXXX or +1 555..."
+              placeholder="+91 XXXXX XXXXX"
               aria-invalid={Boolean(errors.phone)}
               className={`w-full px-4 py-3 rounded-xl border text-sm text-slate-900 placeholder:text-slate-400 bg-slate-50/60 focus:bg-white focus:outline-hidden transition-all ${
                 errors.phone
@@ -214,8 +205,40 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({ preselectedService }) 
           </div>
         </div>
 
-        {/* Service & Budget (with Currency Toggle) */}
+        {/* Indian Market, Service & Budget */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label htmlFor="market" className="block text-xs font-semibold text-slate-800 mb-1.5">
+              Indian City or Market <span className="text-red-500">*</span>
+            </label>
+            <select
+              id="market"
+              name="market"
+              value={formData.market}
+              onChange={handleChange}
+              aria-invalid={Boolean(errors.market)}
+              className={`w-full px-4 py-3 rounded-xl border text-sm text-slate-900 bg-white focus:outline-hidden transition-all ${
+                errors.market
+                  ? "border-red-400 focus:ring-2 focus:ring-red-200"
+                  : "border-slate-200 focus:border-blue-600 focus:ring-2 focus:ring-blue-100"
+              }`}
+            >
+              <option value="">Select your city or market</option>
+              {siteConfig.serviceCities.map((city) => (
+                <option key={city} value={city}>
+                  {city}
+                </option>
+              ))}
+              <option value="Other Indian City">Other Indian City</option>
+            </select>
+            {errors.market && (
+              <p role="alert" className="mt-1.5 text-xs text-red-600 flex items-center gap-1">
+                <AlertCircle className="w-3.5 h-3.5 shrink-0" />
+                {errors.market}
+              </p>
+            )}
+          </div>
+
           <div>
             <label htmlFor="service" className="block text-xs font-semibold text-slate-800 mb-1.5">
               Required Service <span className="text-red-500">*</span>
@@ -236,39 +259,9 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({ preselectedService }) 
           </div>
 
           <div>
-            <div className="flex items-center justify-between mb-1.5">
-              <label htmlFor="budget" className="block text-xs font-semibold text-slate-800">
-                Estimated Project Budget <span className="text-red-500">*</span>
-              </label>
-              <div
-                className="inline-flex rounded-md bg-slate-100 p-0.5 border border-slate-200"
-                role="group"
-                aria-label="Select budget currency"
-              >
-                <button
-                  type="button"
-                  onClick={() => handleCurrencyChange("INR")}
-                  className={`px-2 py-0.5 text-[11px] font-semibold rounded transition-colors cursor-pointer ${
-                    currency === "INR"
-                      ? "bg-white text-blue-600 shadow-2xs"
-                      : "text-slate-600 hover:text-slate-900"
-                  }`}
-                >
-                  INR (₹)
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleCurrencyChange("USD")}
-                  className={`px-2 py-0.5 text-[11px] font-semibold rounded transition-colors cursor-pointer ${
-                    currency === "USD"
-                      ? "bg-white text-blue-600 shadow-2xs"
-                      : "text-slate-600 hover:text-slate-900"
-                  }`}
-                >
-                  USD ($)
-                </button>
-              </div>
-            </div>
+            <label htmlFor="budget" className="block text-xs font-semibold text-slate-800 mb-1.5">
+              Estimated Project Budget (INR) <span className="text-red-500">*</span>
+            </label>
             <select
               id="budget"
               name="budget"

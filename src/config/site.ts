@@ -62,15 +62,6 @@ export const siteConfig = {
       "₹50,000–₹1,00,000",
       "Above ₹1,00,000",
       "Not Decided Yet"
-    ],
-    USD: [
-      "Below $250",
-      "$250–$600",
-      "$600–$1,200",
-      "$1,200–$2,500",
-      "$2,500–$5,000",
-      "Above $5,000",
-      "Not Decided Yet"
     ]
   },
   preferredContactMethods: ["WhatsApp", "Phone Call", "Email"]

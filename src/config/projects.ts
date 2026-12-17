@@ -38,13 +38,13 @@ export const projectsData: ProjectItem[] = [
     category: "Travel & Tourism / Business Website",
     filterTags: ["Business Websites"],
     description:
-      "A modern travel agency website designed to showcase domestic and international travel packages, customized vacation experiences, and transportation services. It provides visitors with essential travel information, an engaging browsing experience, and convenient options for booking inquiries.",
+      "A modern travel agency website designed to showcase domestic tour packages, customized vacation experiences, and transportation services. It provides visitors with essential travel information, an engaging browsing experience, and convenient options for booking inquiries.",
     liveUrl: "https://tarvel-agency.vercel.app/",
     displayUrl: "tarvel-agency.vercel.app",
     architectureSummary:
       "Structured around destination discovery, clear tour package presentation, and frictionless booking inquiry touchpoints across all devices.",
     deliverables: [
-      "Domestic & international tour package showcase",
+      "Domestic tour package showcase",
       "Customized vacation & transport service sections",
       "Destination highlights & travel information layout",
       "Streamlined booking inquiry flow"

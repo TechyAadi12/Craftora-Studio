@@ -40,13 +40,12 @@ export interface FAQItem {
   answer: string;
 }
 
-export type CurrencyCode = "INR" | "USD";
-
 export interface EnquiryFormData {
   fullName: string;
   email: string;
   phone: string;
   companyName: string;
+  market: string;
   service: string;
   budget: string;
   projectDescription: string;

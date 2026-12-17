@@ -89,7 +89,7 @@ export default function OpenGraphImage() {
             ))}
           </div>
           <span style={{ fontSize: "18px", color: "#94A3B8", fontWeight: 600 }}>
-            India &amp; Global Markets
+            Serving Indian Businesses
           </span>
         </div>
       </div>
