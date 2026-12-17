@@ -31,11 +31,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Craftora Studio | Website Development, SEO & Software Agency",
+    default: "Craftora Studio | Website Development,Social Media Management, SEO & Software Automation Agency",
     template: "%s | Craftora Studio"
   },
   description:
-    "Craftora Studio is a digital solutions agency in India offering website development, technical SEO, social media management & custom business software worldwide.",
+    "Craftora Studio is a digital solutions agency in Indian   cities like(Lucknow, Indore, Nagpur , Ahmedabad , Prayagraj, Varanasi, Kanpur, Delhi, Pune,Gujrat,Bangalore,Mumbai,Visakhapatnam,Kolkata,Orissa,Chennai,Goa, Hyderabad) offering website development, technical SEO, social media management & custom business software worldwide.",
   applicationName: siteConfig.name,
   category: "Technology & Digital Agency",
   keywords: [
@@ -69,9 +69,9 @@ export const metadata: Metadata = {
     alternateLocale: ["en_US", "en_GB", "en_AU", "en_CA"],
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "Craftora Studio | Website Development, SEO & Software Agency",
+    title: "Craftora Studio | Website Development,Social Media Management, SEO & Software Automation Agency",
     description:
-      "Modern website development, strategic SEO, social media management, and bespoke business software solutions for ambitious businesses in India and global markets."
+      "Modern website development, strategic SEO, social media management, and bespoke business software solutions for ambitious businesses in India cities like(Lucknow, Indore, Nagpur , Ahmedabad , Prayagraj, Varanasi, Kanpur, Delhi, Pune,Gujrat,Bangalore,Mumbai,Visakhapatnam,Kolkata,Orissa,Chennai,Goa, Hyderabad) and global markets."
   },
   twitter: {
     card: "summary_large_image",
