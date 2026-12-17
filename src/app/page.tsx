@@ -66,7 +66,7 @@ export default function Home() {
         "@type": "WebPage",
         "@id": `${siteConfig.url}/#webpage`,
         url: siteConfig.url,
-        name: "Craftora Studio | Website Development, SEO & Software Agency",
+        name: "ZORVANI Digital | Website Development, SEO & Business Automation India",
         description: siteConfig.description,
         inLanguage: "en",
         isPartOf: {

@@ -10,10 +10,10 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "Digital Services",
   description:
-    "Explore Craftora Studio's website development, SEO, social media management, and custom business software services.",
+    "Explore ZORVANI Digital's website development, SEO, social media management, and business automation services.",
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "Digital Services | Craftora Studio",
+    title: "Digital Services | ZORVANI Digital",
     description:
       "Website development, SEO, social media management, and business automation services for growing businesses.",
     url: "/services",

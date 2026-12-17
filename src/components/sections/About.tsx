@@ -71,13 +71,13 @@ export const About: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <FadeUp className="lg:col-span-6 space-y-5">
             <span className="inline-block text-xs font-bold uppercase tracking-widest text-blue-600">
-              About Craftora Studio
+              About ZORVANI Digital
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
               Technology Meets Business Growth.
             </h2>
             <p className="text-base text-slate-600 leading-relaxed">
-              Craftora Studio is a creative technology and digital solutions agency partnering with
+              ZORVANI Digital is a digital growth and business technology partner serving
               small and medium enterprises, retailers, manufacturers, automobile businesses,
               startups, and service firms across India and international markets.
             </p>
@@ -150,7 +150,7 @@ export const About: React.FC = () => {
         <div>
           <FadeUp className="mb-8">
             <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight mb-2">
-              Why Businesses Partner With Craftora Studio
+              Why Businesses Partner With ZORVANI Digital
             </h3>
             <p className="text-sm sm:text-base text-slate-600 max-w-2xl">
               Built on technical rigor, straightforward pricing, and a practical understanding of

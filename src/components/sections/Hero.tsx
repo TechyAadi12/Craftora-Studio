@@ -65,13 +65,13 @@ export const Hero: React.FC = () => {
             {/* Trust / Agency Positioning Pill */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-2xs text-xs font-semibold text-slate-700">
               <span className="w-2 h-2 rounded-full bg-blue-600" aria-hidden="true" />
-              <span>Digital Solutions &amp; Creative Technology Agency</span>
+              <span>Digital Growth &amp; Business Technology Partner</span>
             </div>
 
             {/* Primary Headline */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-[3.25rem] font-extrabold text-slate-900 tracking-tight leading-[1.12]">
-              Website Development Agency in India for{" "}
-              <span className="text-blue-600">Ambitious Businesses.</span>
+              Digital Solutions That Help Businesses{" "}
+              <span className="text-blue-600">Build, Grow and Scale.</span>
             </h1>
 
             {/* Supporting Description */}
@@ -170,7 +170,7 @@ export const Hero: React.FC = () => {
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
                   </div>
                   <div className="px-3 py-1 rounded-md bg-white border border-slate-200 text-[11px] font-mono text-slate-500">
-                    craftorastudio.com / digital-workspace
+                    Digital workspace / ZORVANI Digital
                   </div>
                   <div className="w-10" />
                 </div>

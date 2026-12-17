@@ -75,7 +75,7 @@ export const Navbar: React.FC = () => {
         {/* Brand Logo */}
         <Link
           href="/"
-          aria-label="Craftora Studio Home"
+          aria-label="ZORVANI Digital Home"
           className="focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600 rounded-lg"
         >
           <BrandLogo variant="dark" />

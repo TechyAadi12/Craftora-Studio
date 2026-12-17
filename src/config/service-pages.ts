@@ -19,10 +19,10 @@ export const servicePages: ServicePageContent[] = [
     slug: "web-development",
     title: "Website Development Agency in India",
     description:
-      "Craftora Studio is a website development agency in India building responsive business websites, ecommerce stores, and custom web applications.",
+      "ZORVANI Digital is a website development agency in India building responsive business websites, ecommerce stores, and custom web applications.",
     h1: "Website Development Agency in India for Growing Businesses",
     intro:
-      "Craftora Studio designs and develops clear, fast, and conversion-focused websites for businesses across Lucknow, Indore, Prayagraj, Ujjain, Ahmedabad, Jaipur, Varanasi, and other Indian cities. Our work combines responsive design, maintainable code, and practical search foundations.",
+      "ZORVANI Digital designs and develops clear, fast, and conversion-focused websites for businesses across Lucknow, Indore, Prayagraj, Ujjain, Ahmedabad, Jaipur, Varanasi, and other Indian cities. Our work combines responsive design, maintainable code, and practical search foundations.",
     problems: [
       "An outdated or difficult-to-use website is reducing enquiries.",
       "The mobile experience is slow, inconsistent, or hard to navigate.",
@@ -124,7 +124,7 @@ export const servicePages: ServicePageContent[] = [
       "Custom business software and workflow automation for invoicing, inventory, CRM, operations, and reporting.",
     h1: "Business Automation and Custom Software Solutions",
     intro:
-      "Craftora Studio develops software around real operating workflows, from sales follow-ups and inventory to billing and internal reporting. We focus on useful features, clear ownership, and integrations that reduce repetitive work.",
+      "ZORVANI Digital develops software around real operating workflows, from sales follow-ups and inventory to billing and internal reporting. We focus on useful features, clear ownership, and integrations that reduce repetitive work.",
     problems: [
       "Manual spreadsheets and disconnected tools create avoidable errors.",
       "Leads, invoices, stock, or employee activity are difficult to track consistently.",

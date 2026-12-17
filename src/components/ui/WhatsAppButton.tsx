@@ -39,7 +39,7 @@ export const WhatsAppButton: React.FC = () => {
         target="_blank"
         rel="noopener noreferrer"
         onClick={handleClick}
-        aria-label="Chat with Craftora Studio on WhatsApp"
+        aria-label="Chat with ZORVANI Digital on WhatsApp"
         className="group flex items-center gap-2.5 rounded-full bg-[#25D366] hover:bg-[#1EB958] text-white pl-3.5 pr-4 py-3 sm:px-4 sm:py-3.5 shadow-lg shadow-emerald-600/25 hover:shadow-xl hover:shadow-emerald-600/35 transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 hover:-translate-y-0.5"
       >
         <WhatsAppIcon className="w-5 h-5 sm:w-6 sm:h-6 shrink-0" />

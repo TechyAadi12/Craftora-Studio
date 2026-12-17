@@ -8,7 +8,7 @@ import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "Review the service scope, ownership, payment, and project terms applicable to Craftora Studio engagements.",
+    "Review the service scope, ownership, payment, and project terms applicable to ZORVANI Digital engagements.",
   alternates: { canonical: "/terms" },
   robots: { index: true, follow: true }
 };
@@ -45,7 +45,7 @@ export default function TermsPage() {
 
           <h2 className="mt-8 text-2xl font-bold text-slate-900">Website use</h2>
           <p className="mt-3 leading-relaxed text-slate-600">
-            You may use this website for lawful project enquiries and review of Craftora Studio&apos;s services. Information on this site is provided for general project planning and may change as services evolve.
+            You may use this website for lawful project enquiries and review of ZORVANI Digital&apos;s services. Information on this site is provided for general project planning and may change as services evolve.
           </p>
         </article>
       </main>

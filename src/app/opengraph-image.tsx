@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Craftora Studio — Website Development, SEO & Business Software Agency";
+export const alt = "ZORVANI Digital — Website Development, SEO & Business Automation";
 export const size = {
   width: 1200,
   height: 630
@@ -38,14 +38,14 @@ export default function OpenGraphImage() {
               fontWeight: 800
             }}
           >
-            C
+            Z
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <span style={{ fontSize: "26px", fontWeight: 700, letterSpacing: "-0.02em" }}>
-              Craftora Studio
+              ZORVANI Digital
             </span>
             <span style={{ fontSize: "14px", color: "#93C5FD", textTransform: "uppercase", letterSpacing: "0.12em" }}>
-              Digital Solutions &amp; Creative Technology Agency
+              Build. Elevate. Evolve.
             </span>
           </div>
         </div>

@@ -31,11 +31,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Website Development Agency in India | Craftora Studio",
-    template: "%s | Craftora Studio"
+    default: "ZORVANI Digital | Website Development, SEO & Business Automation India",
+    template: "%s | ZORVANI Digital"
   },
   description:
-    "Craftora Studio is a website development agency in India building fast, responsive business websites, eCommerce stores, custom web applications, and search-ready digital experiences.",
+    "Grow your business with ZORVANI Digital. Get professional website development, SEO, social media management and business automation services across India.",
   applicationName: siteConfig.name,
   category: "Technology & Digital Agency",
   keywords: [
@@ -65,13 +65,13 @@ export const metadata: Metadata = {
     alternateLocale: ["en_US", "en_GB", "en_AU", "en_CA"],
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "Website Development Agency in India | Craftora Studio",
+    title: "ZORVANI Digital | Website Development, SEO & Business Automation India",
     description:
       "Fast, responsive, and search-ready websites for growing businesses across India."
   },
   twitter: {
     card: "summary_large_image",
-    title: "Craftora Studio | Website Development, SEO & Software Agency",
+    title: "ZORVANI Digital | Website Development, SEO & Business Automation",
     description:
       "High-performance websites, strategic SEO, social media management, and custom business software built around your business goals."
   },

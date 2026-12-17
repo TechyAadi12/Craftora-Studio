@@ -8,7 +8,7 @@ import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Learn how Craftora Studio handles enquiry information, WhatsApp communication, analytics, and website data.",
+    "Learn how ZORVANI Digital handles enquiry information, WhatsApp communication, analytics, and website data.",
   alternates: { canonical: "/privacy-policy" },
   robots: { index: true, follow: true }
 };
@@ -28,7 +28,7 @@ export default function PrivacyPolicyPage() {
           </nav>
           <h1 className="text-4xl font-extrabold text-slate-900">Privacy Policy</h1>
           <p className="mt-5 text-slate-600 leading-relaxed">
-            This policy explains how Craftora Studio handles information submitted through or collected from this website.
+            This policy explains how ZORVANI Digital handles information submitted through or collected from this website.
           </p>
 
           <h2 className="mt-10 text-2xl font-bold text-slate-900">Enquiry information</h2>

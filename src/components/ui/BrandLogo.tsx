@@ -41,7 +41,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ variant = "dark" }) => {
             isLight ? "text-white" : "text-slate-900"
           }`}
         >
-          Craftora <span className="text-blue-600">Studio</span>
+          ZORVANI <span className="text-blue-600">Digital</span>
         </span>
         <span
           className={`text-[10px] font-medium tracking-wider uppercase mt-0.5 ${

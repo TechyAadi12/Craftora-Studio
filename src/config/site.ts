@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "Craftora Studio",
-  shortName: "Craftora",
-  tagline: "Digital Solutions & Creative Technology Agency",
+  name: "ZORVANI Digital",
+  shortName: "ZORVANI",
+  tagline: "Build. Elevate. Evolve.",
   description:
-    "Craftora Studio is a website development agency in India helping businesses improve online visibility, acquire customers, and streamline operations through modern websites and software.",
+    "ZORVANI Digital is an India-focused digital growth and business technology partner providing website development, SEO, social media management, and business automation for growing businesses.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://craftorastudio.com",
   whatsappNumber: "919621082164",
   displayPhone: "+91 96210 82164",
@@ -34,7 +34,7 @@ export const siteConfig = {
     gtmId: process.env.NEXT_PUBLIC_GTM_ID || ""
   },
   socialLinks: {
-    instagram: "https://www.instagram.com/craftoraofficial_/",
+    instagram: "",
     linkedin: "https://linkedin.com",
     github: "https://github.com/TechyAadi12"
   },

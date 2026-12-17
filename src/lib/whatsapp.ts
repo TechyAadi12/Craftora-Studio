@@ -46,6 +46,6 @@ export function generateWhatsAppUrl(message: string, customPhone?: string): stri
  * Constructs the default quick-chat URL for the persistent floating WhatsApp button.
  */
 export function getFloatingWhatsAppUrl(): string {
-  const defaultText = `Hello! I visited Craftora Studio's website and would like to know more about your digital services.`;
+  const defaultText = `Hello! I visited ZORVANI Digital's website and would like to know more about your digital services.`;
   return generateWhatsAppUrl(defaultText);
 }

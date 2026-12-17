@@ -3,9 +3,9 @@ import { FAQItem, ProcessStep } from "@/types";
 export const faqData: FAQItem[] = [
   {
     id: "services-provided",
-    question: "What services does Craftora Studio provide?",
+    question: "What services does ZORVANI Digital provide?",
     answer:
-      "Craftora Studio specializes in four core digital disciplines: modern, high-performance Website Development (business websites, ecommerce, landing pages), strategic SEO Optimization (technical audits, on-page, local rankings), Social Media Management (content calendars, creative designs, audience growth), and custom Business Software Solutions (billing tools, inventory trackers, internal CRM & ERP systems)."
+      "ZORVANI Digital provides four core digital services: website development for businesses, ecommerce stores and applications; technical and local SEO; social media strategy and management; and custom business software solutions for automation, CRM, inventory and operational reporting."
   },
   {
     id: "website-cost",

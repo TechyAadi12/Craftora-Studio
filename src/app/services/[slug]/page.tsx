@@ -23,19 +23,19 @@ export async function generateMetadata({
   if (!page) return {};
 
   return {
-    title: `${page.title} | Craftora Studio`,
+    title: `${page.title} | ZORVANI Digital`,
     description: page.description,
     keywords: [page.primaryKeyword, ...page.secondaryKeywords],
     alternates: { canonical: `/services/${page.slug}` },
     openGraph: {
-      title: `${page.title} | Craftora Studio`,
+      title: `${page.title} | ZORVANI Digital`,
       description: page.description,
       url: `/services/${page.slug}`,
       type: "website"
     },
     twitter: {
       card: "summary_large_image",
-      title: `${page.title} | Craftora Studio`,
+      title: `${page.title} | ZORVANI Digital`,
       description: page.description
     }
   };

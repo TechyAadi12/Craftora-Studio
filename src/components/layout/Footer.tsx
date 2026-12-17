@@ -141,7 +141,7 @@ export const Footer: React.FC = () => {
                   href={siteConfig.socialLinks.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Craftora Studio on Instagram"
+                  aria-label="ZORVANI Digital on Instagram"
                   title="Instagram"
                   className="w-9 h-9 inline-flex items-center justify-center rounded-xl bg-slate-800/80 hover:bg-blue-600 text-slate-300 hover:text-white border border-slate-700 hover:border-blue-500 transition-all"
                 >
@@ -158,7 +158,7 @@ export const Footer: React.FC = () => {
                   href={siteConfig.socialLinks.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Craftora Studio on LinkedIn"
+                  aria-label="ZORVANI Digital on LinkedIn"
                   title="LinkedIn"
                   className="w-9 h-9 inline-flex items-center justify-center rounded-xl bg-slate-800/80 hover:bg-blue-600 text-slate-300 hover:text-white border border-slate-700 hover:border-blue-500 transition-all"
                 >
@@ -175,7 +175,7 @@ export const Footer: React.FC = () => {
                   href={siteConfig.socialLinks.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Craftora Studio on GitHub"
+                  aria-label="ZORVANI Digital on GitHub"
                   title="GitHub"
                   className="w-9 h-9 inline-flex items-center justify-center rounded-xl bg-slate-800/80 hover:bg-blue-600 text-slate-300 hover:text-white border border-slate-700 hover:border-blue-500 transition-all"
                 >
