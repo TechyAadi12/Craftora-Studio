@@ -41,11 +41,12 @@ export const Contact: React.FC = () => {
                 Start a Conversation
               </span>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight mb-4">
-                Let&apos;s Build Something Great Together.
+                Request a Website, SEO or Automation Consultation.
               </h2>
               <p className="text-base text-slate-300 leading-relaxed">
-                Tell us about your business requirements, and let&apos;s explore how the right
-                digital solution can help you grow.
+                Tell us about your business, target city, and digital requirement. ZORVANI Digital
+                can help scope a website, local SEO campaign, social media plan, WhatsApp workflow,
+                CRM solution, or custom software project for your team.
               </p>
             </div>
 

@@ -24,11 +24,12 @@ export const Services: React.FC = () => {
             Our Core Services
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">
-            Digital Solutions Built Around Your Business.
+            Website Development, SEO &amp; Business Automation Services.
           </h2>
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            From building your online presence to optimizing business operations, we deliver digital
-            solutions designed around your business goals.
+            ZORVANI Digital combines website development, technical SEO, social media marketing,
+            and custom business software to improve online visibility, customer enquiries, and
+            day-to-day efficiency.
           </p>
         </FadeUp>
 

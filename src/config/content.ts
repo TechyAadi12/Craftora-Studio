@@ -8,6 +8,12 @@ export const faqData: FAQItem[] = [
       "ZORVANI Digital provides four core digital services: website development for businesses, ecommerce stores and applications; technical and local SEO; social media strategy and management; and custom business software solutions for automation, CRM, inventory and operational reporting."
   },
   {
+    id: "india-cities",
+    question: "Which cities in India do you serve?",
+    answer:
+      "We work with businesses across India, including Lucknow, Prayagraj, Varanasi, Kanpur, Indore, Jaipur, Patna, Agra, Meerut, Gorakhpur, and other Tier 1, Tier 2, and emerging markets. We also support approved international client engagements."
+  },
+  {
     id: "website-cost",
     question: "How much does website development cost?",
     answer:

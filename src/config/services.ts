@@ -7,7 +7,7 @@ export const servicesData: ServiceItem[] = [
     number: "01",
     title: "Website Development",
     shortDescription:
-      "Modern, responsive, and performance-driven websites designed to strengthen your online presence and turn visitors into customers.",
+      "Modern, responsive, and search-ready website development for businesses, ecommerce stores, landing pages, portfolios, and custom web applications.",
     deliverables: [
       "Business & Corporate Websites",
       "Ecommerce Stores & Checkout Portals",

@@ -14,7 +14,7 @@ export const FAQ: React.FC = () => {
             Clarity &amp; Policies
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">
-            Frequently Asked Questions.
+            Website Development, SEO &amp; Software FAQs.
           </h2>
           <p className="text-base text-slate-600">
             Straightforward answers on how we scope projects, timelines, code ownership, and

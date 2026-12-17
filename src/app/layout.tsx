@@ -42,13 +42,25 @@ export const metadata: Metadata = {
     "website development agency in India",
     "website development services in India",
     "website development company in Lucknow",
+    "digital agency in India",
+    "digital marketing agency in India",
+    "SEO agency in India",
+    "SEO services in Lucknow",
+    "local SEO services India",
+    "social media marketing agency",
+    "social media management services",
+    "business automation services",
+    "WhatsApp business automation",
+    "custom CRM development",
+    "custom business software India",
     "business website development",
     "responsive website development",
     "Next.js website development",
     "ecommerce website development",
-    "SEO optimization services",
-    "SEO agency in India",
-    "custom business software development"
+    "ecommerce SEO services",
+    "technical SEO services",
+    "custom business software development",
+    "digital agency in Tier 2 cities"
   ],
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
@@ -67,13 +79,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: "ZORVANI Digital | Website Development, SEO & Business Automation India",
     description:
-      "Fast, responsive, and search-ready websites for growing businesses across India."
+      "Grow with search-ready websites, strategic SEO, social media marketing, and business automation across India."
   },
   twitter: {
     card: "summary_large_image",
     title: "ZORVANI Digital | Website Development, SEO & Business Automation",
     description:
-      "High-performance websites, strategic SEO, social media management, and custom business software built around your business goals."
+      "ZORVANI Digital builds high-performance websites, improves organic visibility, and automates business workflows across India."
   },
   robots: {
     index: true,

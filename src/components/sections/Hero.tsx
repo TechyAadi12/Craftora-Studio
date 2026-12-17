@@ -70,14 +70,15 @@ export const Hero: React.FC = () => {
 
             {/* Primary Headline */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-[3.25rem] font-extrabold text-slate-900 tracking-tight leading-[1.12]">
-              Digital Solutions That Help Businesses{" "}
-              <span className="text-blue-600">Build, Grow and Scale.</span>
+              Digital Agency in India for{" "}
+              <span className="text-blue-600">Websites, SEO &amp; Growth.</span>
             </h1>
 
             {/* Supporting Description */}
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
-              We help ambitious businesses grow through high-performance websites, strategic SEO,
-              social media management, and intelligent business software solutions.
+              ZORVANI Digital helps Indian businesses grow with professional website development,
+              search engine optimization, social media management, and business automation solutions
+              built for measurable enquiries and sustainable operations.
             </p>
 
             {/* Service Category Indicators */}

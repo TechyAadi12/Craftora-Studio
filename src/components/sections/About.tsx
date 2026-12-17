@@ -77,14 +77,14 @@ export const About: React.FC = () => {
               Technology Meets Business Growth.
             </h2>
             <p className="text-base text-slate-600 leading-relaxed">
-              ZORVANI Digital is a digital growth and business technology partner serving
-              small and medium enterprises, retailers, manufacturers, automobile businesses,
-              startups, and service firms across India and international markets.
+              ZORVANI Digital is a digital growth and business technology partner for small and
+              medium enterprises, retailers, manufacturers, automobile businesses, startups,
+              clinics, institutes, real estate firms, and service companies across India.
             </p>
             <p className="text-base text-slate-600 leading-relaxed">
               We bridge the gap between modern software engineering and real-world commercial
-              requirements—combining clean web development, technical SEO, social media strategy,
-              and tailored internal software into cohesive digital systems.
+              requirements—combining search-ready web development, local SEO, social media strategy,
+              WhatsApp automation, CRM solutions, and tailored business software.
             </p>
 
             <div className="pt-2">

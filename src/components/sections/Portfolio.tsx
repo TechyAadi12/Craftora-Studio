@@ -51,11 +51,13 @@ export const Portfolio: React.FC = () => {
               Selected Projects
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-3">
-              Selected Work &amp; Digital Experiences.
+              Website Development and Business Software Portfolio.
             </h2>
             <p className="text-base text-slate-600 leading-relaxed">
-              Explore live business websites, e-commerce platforms, and SaaS web applications
-              crafted across supply, travel, automotive, finance, and productivity sectors.
+              Explore responsive business websites, e-commerce platforms, and custom SaaS
+              applications built for supply, travel, automotive, finance, retail, and productivity
+              sectors. Each project demonstrates practical UX, maintainable technology, and clear
+              customer inquiry journeys.
             </p>
           </FadeUp>
 

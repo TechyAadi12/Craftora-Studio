@@ -4,7 +4,7 @@ export const siteConfig = {
   tagline: "Build. Elevate. Evolve.",
   description:
     "ZORVANI Digital is an India-focused digital growth and business technology partner providing website development, SEO, social media management, and business automation for growing businesses.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://craftorastudio.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://zorvanidigital.in",
   whatsappNumber: "919621082164",
   displayPhone: "+91 96210 82164",
   telHref: "tel:+919621082164",
@@ -35,8 +35,8 @@ export const siteConfig = {
   },
   socialLinks: {
     instagram: "",
-    linkedin: "https://linkedin.com",
-    github: "https://github.com/TechyAadi12"
+    linkedin: "",
+    github: ""
   },
   navLinks: [
     { label: "Home", href: "#hero", id: "hero" },
