@@ -17,12 +17,12 @@ export interface ServicePageContent {
 export const servicePages: ServicePageContent[] = [
   {
     slug: "web-development",
-    title: "Website Development Services",
+    title: "Website Development Agency in India",
     description:
-      "Responsive, high-performance business websites and ecommerce experiences built with modern web technology.",
-    h1: "Website Development Services for Growing Businesses",
+      "Craftora Studio is a website development agency in India building responsive business websites, ecommerce stores, and custom web applications.",
+    h1: "Website Development Agency in India for Growing Businesses",
     intro:
-      "Craftora Studio designs and develops clear, fast, and conversion-focused websites that make your offer easy to understand. Our work combines responsive design, maintainable code, and practical search foundations.",
+      "Craftora Studio designs and develops clear, fast, and conversion-focused websites for businesses across Lucknow, Indore, Prayagraj, Ujjain, Ahmedabad, Jaipur, Varanasi, and other Indian cities. Our work combines responsive design, maintainable code, and practical search foundations.",
     problems: [
       "An outdated or difficult-to-use website is reducing enquiries.",
       "The mobile experience is slow, inconsistent, or hard to navigate.",

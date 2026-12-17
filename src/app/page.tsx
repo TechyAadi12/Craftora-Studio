@@ -29,10 +29,20 @@ export default function Home() {
         email: siteConfig.email,
         telephone: siteConfig.displayPhone,
         description: siteConfig.description,
-        areaServed: siteConfig.primaryMarkets.map((market) => ({
-          "@type": "Country",
-          name: market
-        })),
+        areaServed: [
+          ...siteConfig.primaryMarkets.map((market) => ({
+            "@type": "Country",
+            name: market
+          })),
+          ...siteConfig.serviceCities.map((city) => ({
+            "@type": "City",
+            name: city,
+            containedInPlace: {
+              "@type": "Country",
+              name: "India"
+            }
+          }))
+        ],
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "sales",
@@ -82,10 +92,20 @@ export default function Home() {
         provider: {
           "@id": `${siteConfig.url}/#organization`
         },
-        areaServed: siteConfig.primaryMarkets.map((market) => ({
-          "@type": "Country",
-          name: market
-        })),
+        areaServed: [
+          ...siteConfig.primaryMarkets.map((market) => ({
+            "@type": "Country",
+            name: market
+          })),
+          ...siteConfig.serviceCities.map((city) => ({
+            "@type": "City",
+            name: city,
+            containedInPlace: {
+              "@type": "Country",
+              name: "India"
+            }
+          }))
+        ],
         serviceType: servicesData.map((service) => service.title),
         knowsAbout: [
           "Website Development",

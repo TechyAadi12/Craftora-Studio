@@ -70,8 +70,8 @@ export const Hero: React.FC = () => {
 
             {/* Primary Headline */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-[3.25rem] font-extrabold text-slate-900 tracking-tight leading-[1.12]">
-              Building Digital Experiences That{" "}
-              <span className="text-blue-600">Move Businesses Forward.</span>
+              Website Development Agency in India for{" "}
+              <span className="text-blue-600">Ambitious Businesses.</span>
             </h1>
 
             {/* Supporting Description */}

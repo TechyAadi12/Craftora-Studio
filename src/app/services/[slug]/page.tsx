@@ -64,10 +64,20 @@ export default async function ServiceDetailPage({
         description: page.description,
         url: canonicalUrl,
         provider: { "@id": `${siteConfig.url}/#organization` },
-        areaServed: siteConfig.primaryMarkets.map((market) => ({
-          "@type": "Country",
-          name: market
-        })),
+        areaServed: [
+          ...siteConfig.primaryMarkets.map((market) => ({
+            "@type": "Country",
+            name: market
+          })),
+          ...siteConfig.serviceCities.map((city) => ({
+            "@type": "City",
+            name: city,
+            containedInPlace: {
+              "@type": "Country",
+              name: "India"
+            }
+          }))
+        ],
         serviceType: page.title
       },
       {
