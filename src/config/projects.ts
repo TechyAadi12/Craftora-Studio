@@ -27,7 +27,7 @@ export const projectsData: ProjectItem[] = [
     ],
     technologies: ["Next.js", "React", "Tailwind CSS", "Responsive UI"],
     recommendedService: "Website Development",
-    thumbnail: "/projects/g-india-mart.svg",
+    thumbnail: "/projects/GIndia%20Mart.png",
     thumbnailAlt: "G India Mart sand supply business website mockup on desktop and mobile",
     accentGradient: "from-amber-700 via-slate-800 to-slate-950",
     mobileSubtitle: "Material Catalog & Inquiries"
@@ -51,7 +51,7 @@ export const projectsData: ProjectItem[] = [
     ],
     technologies: ["Next.js", "React", "Tailwind CSS", "Responsive UI"],
     recommendedService: "Website Development",
-    thumbnail: "/projects/rudransh-tours.svg",
+    thumbnail: "/projects/Rudransh%20Tour%26Travel.png",
     thumbnailAlt: "Rudransh Tours & Travel agency website preview showing travel packages",
     accentGradient: "from-sky-700 via-blue-800 to-slate-950",
     mobileSubtitle: "Packages & Booking Inquiries"
@@ -75,7 +75,7 @@ export const projectsData: ProjectItem[] = [
     ],
     technologies: ["React", "TypeScript", "Tailwind CSS", "Dashboard UI"],
     recommendedService: "Business Software Solutions",
-    thumbnail: "/projects/moneta-expense.svg",
+    thumbnail: "/projects/Moneta.png",
     thumbnailAlt: "Moneta Expense Tracker SaaS dashboard interface for personal finance management",
     accentGradient: "from-emerald-700 via-teal-800 to-slate-950",
     mobileSubtitle: "Expense & Budget Dashboard"
@@ -99,7 +99,7 @@ export const projectsData: ProjectItem[] = [
     ],
     technologies: ["Next.js", "React", "Tailwind CSS", "Responsive UI"],
     recommendedService: "Website Development",
-    thumbnail: "/projects/pandey-auto.svg",
+    thumbnail: "/projects/Pandey%20Auto%20Centre.png",
     thumbnailAlt: "Pandey Auto Centre automotive spare parts and accessories website preview",
     accentGradient: "from-blue-700 via-indigo-800 to-slate-950",
     mobileSubtitle: "Auto Parts & Accessories"
@@ -123,7 +123,7 @@ export const projectsData: ProjectItem[] = [
     ],
     technologies: ["React", "TypeScript", "Tailwind CSS", "SaaS UI"],
     recommendedService: "Business Software Solutions",
-    thumbnail: "/projects/daylight-planner.svg",
+    thumbnail: "/projects/Daylight.png",
     thumbnailAlt: "Daylight Daily Planner and To-Do productivity web app preview",
     accentGradient: "from-violet-700 via-indigo-800 to-slate-950",
     mobileSubtitle: "Daily Tasks & Schedule"
