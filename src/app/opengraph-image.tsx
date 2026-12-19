@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "ZORVANI Digital — Website Development, SEO & Business Automation";
+export const alt = "ZORVANI Digital — Website Development, Local SEO & Business Software in Eastern Uttar Pradesh";
 export const size = {
   width: 1200,
   height: 630

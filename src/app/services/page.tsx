@@ -5,17 +5,16 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { EnquiryProvider } from "@/context/EnquiryContext";
 import { servicesData } from "@/config/services";
-import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Digital Services",
   description:
-    "Explore ZORVANI Digital's website development, SEO, social media management, and business automation services.",
+    "Explore website development, local SEO, social media management, and business software services for businesses in Eastern Uttar Pradesh.",
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Digital Services | ZORVANI Digital",
     description:
-      "Website development, SEO, social media management, and business automation services for growing businesses.",
+      "Website development, local SEO, social media management, and custom business software across Purvanchal.",
     url: "/services",
     type: "website"
   }
@@ -61,26 +60,6 @@ export default function ServicesPage() {
             ))}
           </div>
         </section>
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "CollectionPage",
-              "@id": `${siteConfig.url}/services/#webpage`,
-              name: "Digital Services",
-              url: `${siteConfig.url}/services`,
-              isPartOf: { "@id": `${siteConfig.url}/#website` },
-              mainEntity: servicesData.map((service) => ({
-                "@type": "Service",
-                name: service.title,
-                description: service.shortDescription,
-                url: `${siteConfig.url}/services/${service.slug}`
-              }))
-            }).replace(/</g, "\\u003c")
-          }}
-        />
       </main>
       <Footer />
       <WhatsAppButton />

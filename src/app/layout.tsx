@@ -31,61 +31,26 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "ZORVANI Digital | Website Development, SEO & Business Automation India",
+    default: "Web Development & Local SEO in Eastern Uttar Pradesh | ZORVANI Digital",
     template: "%s | ZORVANI Digital"
   },
-  description:
-    "Grow your business with ZORVANI Digital. Get professional website development, SEO, social media management and business automation services across India.",
+  description: siteConfig.description,
   applicationName: siteConfig.name,
-  category: "Technology & Digital Agency",
-  keywords: [
-    "website development agency in India",
-    "website development services in India",
-    "website development company in Lucknow",
-    "digital agency in India",
-    "digital marketing agency in India",
-    "SEO agency in India",
-    "SEO services in Lucknow",
-    "local SEO services India",
-    "social media marketing agency",
-    "social media management services",
-    "business automation services",
-    "WhatsApp business automation",
-    "custom CRM development",
-    "custom business software India",
-    "business website development",
-    "responsive website development",
-    "Next.js website development",
-    "ecommerce website development",
-    "ecommerce SEO services",
-    "technical SEO services",
-    "custom business software development",
-    "digital agency in Tier 2 cities"
-  ],
+  category: "Digital Services",
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
   publisher: siteConfig.name,
-  alternates: {
-    canonical: "/"
-  },
-  verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined
-  },
   openGraph: {
     type: "website",
     locale: "en_IN",
-    alternateLocale: ["en_US", "en_GB", "en_AU", "en_CA"],
-    url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "ZORVANI Digital | Website Development, SEO & Business Automation India",
-    description:
-      "Grow with search-ready websites, strategic SEO, social media marketing, and business automation across India."
+    title: "Web Development & Local SEO in Eastern Uttar Pradesh",
+    description: siteConfig.description
   },
   twitter: {
     card: "summary_large_image",
-    title: "ZORVANI Digital | Website Development, SEO & Business Automation",
-    description:
-      "ZORVANI Digital builds high-performance websites, improves organic visibility, and automates business workflows across India."
+    title: "Web Development & Local SEO in Eastern Uttar Pradesh",
+    description: siteConfig.description
   },
   robots: {
     index: true,
@@ -113,6 +78,31 @@ export default function RootLayout({
       className={`${plusJakarta.variable} ${manrope.variable} ${inter.variable} scroll-smooth`}
     >
       <body className="min-h-screen flex flex-col bg-[#F8FAFC] text-[#111827] antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "ProfessionalService",
+              "@id": `${siteConfig.url}/#business`,
+              name: siteConfig.name,
+              url: siteConfig.url,
+              logo: `${siteConfig.url}/icon.svg`,
+              telephone: "+91-96210-82164",
+              email: siteConfig.email,
+              areaServed: [
+                "Varanasi",
+                "Gorakhpur",
+                "Prayagraj",
+                "Ballia",
+                "Ghazipur",
+                "Uttar Pradesh",
+                "India"
+              ],
+              priceRange: "₹₹"
+            }).replace(/</g, "\\u003c")
+          }}
+        />
         {/* Optional Google Analytics 4 integration (only loaded when configured via env) */}
         {gaMeasurementId && (
           <>

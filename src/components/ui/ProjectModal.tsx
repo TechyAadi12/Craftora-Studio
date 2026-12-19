@@ -125,8 +125,9 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
                   <Image
                     src={project.thumbnail}
                     alt={project.thumbnailAlt}
-                    fill
-                    className="object-cover"
+                    width={1200}
+                    height={750}
+                    className="h-full w-full object-cover"
                   />
                 </div>
               </div>

@@ -23,9 +23,8 @@ export async function generateMetadata({
   if (!page) return {};
 
   return {
-    title: `${page.title} | ZORVANI Digital`,
+    title: page.title,
     description: page.description,
-    keywords: [page.primaryKeyword, ...page.secondaryKeywords],
     alternates: { canonical: `/services/${page.slug}` },
     openGraph: {
       title: `${page.title} | ZORVANI Digital`,
@@ -53,6 +52,9 @@ export default async function ServiceDetailPage({
 
   const otherServices = servicesData.filter((item) => item.slug !== slug);
   const canonicalUrl = `${siteConfig.url}/services/${page.slug}`;
+  const whatsappUrl = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(
+    `Hello ZORVANI Digital, I would like to discuss ${page.title}. Please share the next steps.`
+  )}`;
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -63,21 +65,8 @@ export default async function ServiceDetailPage({
         name: page.title,
         description: page.description,
         url: canonicalUrl,
-        provider: { "@id": `${siteConfig.url}/#organization` },
-        areaServed: [
-          ...siteConfig.primaryMarkets.map((market) => ({
-            "@type": "Country",
-            name: market
-          })),
-          ...siteConfig.serviceCities.map((city) => ({
-            "@type": "City",
-            name: city,
-            containedInPlace: {
-              "@type": "Country",
-              name: "India"
-            }
-          }))
-        ],
+        provider: { "@id": `${siteConfig.url}/#business` },
+        areaServed: [...siteConfig.serviceCities, "Uttar Pradesh", "India"],
         serviceType: page.title
       },
       {
@@ -195,6 +184,33 @@ export default async function ServiceDetailPage({
                 </Link>
               </div>
             </aside>
+          </div>
+        </section>
+
+        <section className="border-y border-slate-200 bg-slate-50 py-16">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl font-bold text-slate-900">Indicative INR Pricing</h2>
+            <p className="mt-3 max-w-3xl text-slate-600">
+              These starting ranges help with planning. Final pricing depends on the agreed scope,
+              content, integrations, and timeline.
+            </p>
+            <div className="mt-6 grid gap-4 md:grid-cols-3">
+              {page.pricing.map((tier) => (
+                <article key={tier.name} className="rounded-2xl border border-slate-200 bg-white p-5">
+                  <h3 className="font-bold text-slate-900">{tier.name}</h3>
+                  <p className="mt-2 text-xl font-extrabold text-blue-700">{tier.price}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600">{tier.description}</p>
+                </article>
+              ))}
+            </div>
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex rounded-xl bg-green-600 px-5 py-3 text-sm font-semibold text-white hover:bg-green-700"
+            >
+              Discuss {page.title} on WhatsApp
+            </a>
           </div>
         </section>
 

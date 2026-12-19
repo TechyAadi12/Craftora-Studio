@@ -24,7 +24,7 @@ export const Services: React.FC = () => {
             Our Core Services
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">
-            Website Development, SEO &amp; Business Automation Services.
+            Website Development, SEO &amp; Business Software Services.
           </h2>
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
             ZORVANI Digital combines website development, technical SEO, social media marketing,

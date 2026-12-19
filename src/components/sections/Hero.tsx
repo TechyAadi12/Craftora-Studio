@@ -70,15 +70,15 @@ export const Hero: React.FC = () => {
 
             {/* Primary Headline */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-[3.25rem] font-extrabold text-slate-900 tracking-tight leading-[1.12]">
-              Digital Agency in India for{" "}
-              <span className="text-blue-600">Websites, SEO &amp; Growth.</span>
+              Website Development &amp; Local SEO for{" "}
+              <span className="text-blue-600">Eastern Uttar Pradesh.</span>
             </h1>
 
             {/* Supporting Description */}
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
-              ZORVANI Digital helps Indian businesses grow with professional website development,
-              search engine optimization, social media management, and business automation solutions
-              built for measurable enquiries and sustainable operations.
+              We build fast, search-ready websites and practical software for businesses in Varanasi,
+              Gorakhpur, Prayagraj, Ballia, and Ghazipur—alongside local SEO and social media support
+              designed around real customer enquiries.
             </p>
 
             {/* Service Category Indicators */}
@@ -124,7 +124,7 @@ export const Hero: React.FC = () => {
               <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-slate-600 font-medium">
                 <span className="inline-flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-blue-600" />
-                  India-Focused Digital Services
+                  Purvanchal-Focused Digital Services
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-blue-600" />

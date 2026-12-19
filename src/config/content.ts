@@ -9,9 +9,9 @@ export const faqData: FAQItem[] = [
   },
   {
     id: "india-cities",
-    question: "Which cities in India do you serve?",
+    question: "Which cities in Uttar Pradesh do you serve?",
     answer:
-      "We work with businesses across India, including Lucknow, Prayagraj, Varanasi, Kanpur, Indore, Jaipur, Patna, Agra, Meerut, Gorakhpur, and other Tier 1, Tier 2, and emerging Indian markets."
+      "Our Phase 1 local focus is Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur. We also discuss suitable projects with businesses elsewhere in India."
   },
   {
     id: "website-cost",

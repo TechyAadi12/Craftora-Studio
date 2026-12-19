@@ -9,147 +9,162 @@ export interface ServicePageContent {
   problems: string[];
   benefits: string[];
   process: Array<{ title: string; description: string }>;
+  pricing: Array<{ name: string; price: string; description: string }>;
   faqs: Array<{ question: string; answer: string }>;
-  primaryKeyword: string;
-  secondaryKeywords: string[];
 }
 
 export const servicePages: ServicePageContent[] = [
   {
-    slug: "web-development",
-    title: "Website Development Agency in India",
+    slug: "website-development",
+    title: "Website Development in Eastern Uttar Pradesh",
     description:
-      "ZORVANI Digital is a website development agency in India building responsive business websites, ecommerce stores, and custom web applications.",
-    h1: "Website Development Agency in India for Growing Businesses",
+      "Get a fast, mobile-friendly business website from ZORVANI Digital. Website design and development for Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur.",
+    h1: "Website Development for Purvanchal Businesses",
     intro:
-      "ZORVANI Digital designs and develops clear, fast, and conversion-focused websites for businesses across Lucknow, Indore, Prayagraj, Ujjain, Ahmedabad, Jaipur, Varanasi, and other Indian cities. Our work combines responsive design, maintainable code, and practical search foundations.",
+      "We create responsive business websites that explain your offer, build trust, and make it easy to call or enquire. From Varanasi hospitality and textile businesses to schools and retailers in Ballia, each project is planned around its customers and day-to-day needs.",
     problems: [
-      "An outdated or difficult-to-use website is reducing enquiries.",
-      "The mobile experience is slow, inconsistent, or hard to navigate.",
-      "Your services and products are not presented clearly enough to build trust.",
-      "The existing site is hard to maintain or integrate with business tools."
+      "Customers cannot quickly find your services, location, hours, or contact details.",
+      "Your current website is difficult to use on mobile or has become outdated.",
+      "Products, rooms, tour packages, or professional services are hard to compare online.",
+      "The site does not provide a clear call, enquiry, or WhatsApp path."
     ],
     benefits: [
-      "A responsive experience across mobile, tablet, and desktop devices.",
-      "Clean information architecture that helps visitors find the right solution.",
-      "Performance-aware development using Next.js, React, and modern CSS.",
-      "A maintainable codebase with ownership of the delivered source."
+      "Responsive pages with clear navigation and direct enquiry options.",
+      "Search-friendly page structure, metadata, and internal links.",
+      "Content and calls to action aligned with your products and local audience.",
+      "A maintainable implementation with a documented handover."
     ],
     process: [
-      { title: "Discovery", description: "Clarify goals, audiences, content, and required integrations." },
-      { title: "Design", description: "Create a responsive interface and a clear conversion journey." },
-      { title: "Development", description: "Build reusable components, validate data, and optimize rendering." },
-      { title: "Launch", description: "Test key flows, verify indexing signals, and prepare for deployment." }
+      { title: "Discovery", description: "Agree audiences, goals, site structure, content, and integrations." },
+      { title: "Design", description: "Plan a mobile-first experience that presents your offer clearly." },
+      { title: "Development", description: "Build and test the site, contact flows, and responsive layouts." },
+      { title: "Launch", description: "Review content, indexing signals, analytics setup, and handover." }
+    ],
+    pricing: [
+      { name: "Starter", price: "₹8,000–₹15,000", description: "Focused landing page or compact business website." },
+      { name: "Business", price: "₹15,000–₹35,000", description: "Multi-page service or catalogue website with enquiry flows." },
+      { name: "Custom", price: "From ₹35,000", description: "Ecommerce, integrations, or bespoke web application scope." }
     ],
     faqs: [
-      { question: "What types of websites do you develop?", answer: "We develop business websites, ecommerce storefronts, landing pages, portfolio sites, and custom web applications." },
-      { question: "Will my website be mobile-friendly?", answer: "Yes. Responsive layouts and mobile usability are included throughout the design and development process." },
-      { question: "Do you provide website maintenance?", answer: "Ongoing maintenance can cover updates, monitoring, content changes, and technical improvements." }
+      { question: "What kinds of business websites do you build?", answer: "We build service websites, business catalogues, landing pages, ecommerce experiences, portfolios, and custom web applications." },
+      { question: "Will the website work well on phones?", answer: "Yes. Responsive layouts and mobile enquiry paths are part of the design and development scope." },
+      { question: "Can you help with website content and local SEO?", answer: "We can structure service and location content, page metadata, internal links, and technical SEO foundations as part of the project." },
+      { question: "How much does a business website cost?", answer: "Indicative packages start at ₹8,000. Final pricing depends on page count, content, design, integrations, and ecommerce requirements." }
     ],
-    primaryKeyword: "website development services",
-    secondaryKeywords: ["web development company", "responsive website development", "Next.js website development", "business website development"]
   },
   {
-    slug: "seo-services",
-    title: "SEO Services",
+    slug: "seo-optimization",
+    title: "Local SEO Optimization in Purvanchal",
     description:
-      "Technical SEO, on-page optimization, local search strategy, and analytics-ready implementation for sustainable organic growth.",
-    h1: "SEO Services for Search Visibility and Qualified Traffic",
+      "Improve local search visibility with technical SEO, useful city-focused content, and Google Business Profile support for Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur.",
+    h1: "Local SEO for Businesses Across Purvanchal",
     intro:
-      "Our SEO work starts with how people search, what your website communicates, and whether search engines can interpret it reliably. We improve technical health, page relevance, and internal structure without making unsupported promises.",
+      "Our SEO work helps local customers understand what you offer and where you serve. We review crawlability, page quality, and local discovery signals, then prioritize practical improvements without promising fixed rankings.",
     problems: [
-      "Important pages are difficult for search engines to crawl or understand.",
-      "Existing content does not clearly match commercial search intent.",
-      "Technical errors and weak internal linking limit organic discovery.",
-      "Traffic data is difficult to use because analytics and goals are not configured."
+      "Local customers do not find the right service page in search.",
+      "Your website has thin, duplicated, or unclear service information.",
+      "Technical indexing, mobile performance, or internal linking needs attention.",
+      "Your team cannot tell which search visits lead to calls and enquiries."
     ],
     benefits: [
-      "An evidence-based priority list for technical and on-page improvements.",
-      "Clear content structure around relevant services and customer questions.",
-      "Schema, crawl, sitemap, canonical, and indexability checks.",
-      "Measurement plans using Search Console and analytics where configured."
+      "An actionable technical and on-page audit with prioritized fixes.",
+      "Keyword and content planning grounded in local search intent.",
+      "Local landing pages and internal links that reflect distinct customer needs.",
+      "Search Console and analytics guidance where access is available."
     ],
     process: [
-      { title: "Audit", description: "Review indexing, architecture, metadata, content, links, and Core Web Vitals." },
-      { title: "Prioritize", description: "Map findings to search intent and commercial business value." },
-      { title: "Optimize", description: "Implement technical fixes and improve priority page content." },
-      { title: "Measure", description: "Track coverage, queries, engagement, and conversion outcomes." }
+      { title: "Audit", description: "Review indexing, page content, performance, metadata, and local signals." },
+      { title: "Prioritize", description: "Map opportunities to the services, customers, and locations that matter." },
+      { title: "Optimize", description: "Improve technical foundations and useful, differentiated page content." },
+      { title: "Measure", description: "Review search queries, index coverage, calls, and enquiry activity." }
+    ],
+    pricing: [
+      { name: "SEO Audit", price: "₹5,000–₹10,000", description: "One-time technical, on-page, and local visibility review." },
+      { name: "Local Growth", price: "₹8,000–₹15,000 / month", description: "Monthly optimization for a focused set of services and locations." },
+      { name: "Multi-location", price: "From ₹15,000 / month", description: "Broader content and measurement scope for multiple locations." }
     ],
     faqs: [
-      { question: "How long does SEO take?", answer: "Timelines vary by competition, site history, and implementation scope. SEO is a sustained process rather than a guaranteed fixed ranking outcome." },
-      { question: "Do you offer local SEO?", answer: "We can improve local page structure, local relevance, citations, and Google Business Profile setup when the business is eligible." },
-      { question: "Do you provide SEO reports?", answer: "Reporting can cover indexing, search queries, priority pages, technical fixes, and configured conversion activity." }
+      { question: "Can SEO bring customers from my city?", answer: "Local SEO can improve relevance and discovery for city-based searches, but rankings and enquiries depend on competition, business details, and ongoing work." },
+      { question: "How soon should I expect SEO results?", answer: "There is no guaranteed timeline. Changes may take weeks or months to be reflected, depending on competition, site history, and search engine crawling." },
+      { question: "Do you work on Google Business Profiles?", answer: "Yes, we can help eligible businesses review and improve their Google Business Profile information and local content." },
+      { question: "What is included in monthly SEO?", answer: "Scope can include technical checks, page optimization, local content planning, Search Console review, and a monthly progress summary." }
     ],
-    primaryKeyword: "SEO services",
-    secondaryKeywords: ["SEO agency", "technical SEO services", "on-page SEO", "local SEO optimization"]
   },
   {
     slug: "social-media-management",
-    title: "Social Media Management",
+    title: "Social Media Management in Eastern Uttar Pradesh",
     description:
-      "Consistent content planning, brand-focused design, and social media reporting for an engaged digital presence.",
-    h1: "Social Media Management Built Around Your Brand",
+      "Plan consistent, locally relevant social media content with ZORVANI Digital. Strategy, creative production, publishing, and reporting for Purvanchal businesses.",
+    h1: "Social Media Management for Local Businesses",
     intro:
-      "We help businesses plan and publish useful, consistent social content that reflects a clear brand voice. Our approach combines content strategy, visual design, profile optimization, and practical performance review.",
+      "We help local businesses maintain a clear and consistent presence on the social platforms their customers use. Content plans can spotlight seasonal offers, products, services, and useful updates without relying on generic posting templates.",
     problems: [
-      "Posting is inconsistent or reactive rather than planned.",
-      "Visual assets do not share a recognizable brand style.",
-      "Campaign and profile goals are not tied to a clear content plan.",
-      "Teams do not know which formats or topics create useful engagement."
+      "Social updates are irregular and do not support a clear business goal.",
+      "Product or service posts lack a consistent visual identity.",
+      "The team needs a practical calendar and a reliable review process.",
+      "Engagement numbers are reported without useful business context."
     ],
     benefits: [
-      "A practical monthly content calendar and repeatable workflow.",
-      "Original post graphics and formats aligned with the brand.",
-      "Clearer profile positioning and audience-focused calls to action.",
-      "Performance summaries that help refine future content."
+      "A monthly content plan linked to your audience and campaign priorities.",
+      "Branded graphics and captions prepared for selected channels.",
+      "A repeatable approval and publishing workflow.",
+      "Clear monthly reporting on content activity and audience response."
     ],
     process: [
-      { title: "Position", description: "Define audience, brand tone, channels, and content priorities." },
-      { title: "Plan", description: "Create themes and a monthly calendar with publish expectations." },
-      { title: "Create", description: "Produce and review visuals, captions, and channel-specific formats." },
-      { title: "Evaluate", description: "Measure response and adjust topics, formats, and publishing rhythm." }
+      { title: "Position", description: "Set the audience, brand voice, selected platforms, and goals." },
+      { title: "Plan", description: "Prepare monthly themes, formats, and a review calendar." },
+      { title: "Create", description: "Produce channel-ready creative and copy for approval." },
+      { title: "Review", description: "Summarize activity and use audience response to refine future content." }
+    ],
+    pricing: [
+      { name: "Content Starter", price: "₹6,000–₹10,000 / month", description: "A compact monthly calendar and a set of branded posts." },
+      { name: "Managed Presence", price: "₹10,000–₹18,000 / month", description: "Planning, creative, publishing coordination, and reporting." },
+      { name: "Campaign Support", price: "From ₹18,000 / month", description: "Expanded campaign creative and channel coordination; ad spend separate." }
     ],
     faqs: [
-      { question: "Which social platforms do you manage?", answer: "Common options include Instagram, Facebook, and LinkedIn. The right channels depend on your audience and business goals." },
-      { question: "Do you provide graphic design?", answer: "Yes. Social media graphics can be planned and created as part of a content package." },
-      { question: "Can you manage advertising campaigns?", answer: "Campaign scope can include paid social planning and setup, subject to platform access and an agreed media budget." }
+      { question: "Which platforms can you support?", answer: "The plan can focus on Instagram, Facebook, or LinkedIn depending on your audience and business objectives." },
+      { question: "Do you create the graphics and captions?", answer: "Yes. Packages can include branded post graphics and captions prepared for your approval." },
+      { question: "Is paid advertising included in the monthly price?", answer: "Advertising budgets are separate. Campaign setup and management can be scoped alongside the content plan." },
+      { question: "How do you measure social media work?", answer: "Reporting can include publishing consistency, reach, engagement, audience response, and agreed enquiry indicators where tracking is available." }
     ],
-    primaryKeyword: "social media management services",
-    secondaryKeywords: ["social media marketing agency", "Instagram management", "social media content creation", "social media strategy"]
   },
   {
-    slug: "business-automation",
-    title: "Business Automation & Custom Software",
+    slug: "business-software-solutions",
+    title: "Business Software Solutions in Purvanchal",
     description:
-      "Custom business software and workflow automation for invoicing, inventory, CRM, operations, and reporting.",
-    h1: "Business Automation and Custom Software Solutions",
+      "Custom business software for billing, inventory, CRM, and reporting. ZORVANI Digital helps Purvanchal businesses replace repetitive manual workflows with practical tools.",
+    h1: "Business Software Built Around Your Workflows",
     intro:
-      "ZORVANI Digital develops software around real operating workflows, from sales follow-ups and inventory to billing and internal reporting. We focus on useful features, clear ownership, and integrations that reduce repetitive work.",
+      "We design lightweight business applications around the way your team actually works. For traders and retailers, that can mean clearer stock and billing workflows; for service teams, it may mean a simple lead tracker or operational dashboard.",
     problems: [
-      "Manual spreadsheets and disconnected tools create avoidable errors.",
-      "Leads, invoices, stock, or employee activity are difficult to track consistently.",
-      "Ready-made software does not match the way the team works.",
-      "Managers need a clearer view of operational data and status."
+      "Stock, billing, and customer information is spread across disconnected tools.",
+      "Manual entry creates duplicate work and avoidable mistakes.",
+      "Generic software does not match your existing process or reporting needs.",
+      "Owners cannot quickly see sales, lead, or inventory status."
     ],
     benefits: [
-      "Custom workflows shaped around specific business processes.",
-      "Clear dashboards for inventory, sales, billing, or operational reporting.",
-      "API integrations and shared data where the project requires it.",
-      "Maintainable implementation and source-code ownership after delivery."
+      "A workflow mapped to your users, data, and business rules.",
+      "Practical inventory, billing, CRM, and reporting features.",
+      "Role-aware screens and clear data handoff requirements.",
+      "A staged delivery with testing, documentation, and source handover."
     ],
     process: [
-      { title: "Map", description: "Document current tasks, data, users, exceptions, and success measures." },
-      { title: "Design", description: "Define the information model, interface, permissions, and integrations." },
-      { title: "Build", description: "Develop and test practical workflows in measurable milestones." },
-      { title: "Deploy", description: "Support setup, handoff, and continued refinement after launch." }
+      { title: "Map", description: "Document current tasks, users, data, exceptions, and priorities." },
+      { title: "Scope", description: "Agree on a focused first release and measurable acceptance criteria." },
+      { title: "Build", description: "Develop and test workflows in reviewable milestones." },
+      { title: "Handover", description: "Prepare deployment, team walkthrough, and improvement plan." }
+    ],
+    pricing: [
+      { name: "Workflow Prototype", price: "₹15,000–₹30,000", description: "A focused clickable or functional prototype for one workflow." },
+      { name: "Business Tool", price: "₹35,000–₹80,000", description: "A small custom application such as a CRM or inventory tool." },
+      { name: "Integrated System", price: "From ₹80,000", description: "Multi-role software, reporting, or integrations scoped to requirements." }
     ],
     faqs: [
-      { question: "What kind of business software can you build?", answer: "Examples include inventory tools, billing software, CRM systems, dashboards, ERP modules, and internal workflow applications." },
-      { question: "Can your software connect with existing tools?", answer: "Integrations are possible through APIs and documented connectors, subject to access and technical compatibility." },
-      { question: "Do you build WhatsApp automation?", answer: "We can scope WhatsApp-related lead capture or notification workflows where the service and platform requirements permit it." }
+      { question: "Can you build GST billing or inventory software?", answer: "We can scope custom billing and inventory workflows. Tax calculations and statutory requirements need to be reviewed with your accountant before launch." },
+      { question: "Can custom software connect with my existing tools?", answer: "Integrations may be possible through documented APIs or data exports, subject to access and compatibility." },
+      { question: "How is a software project priced?", answer: "Pricing depends on workflows, user roles, data migration, integrations, and security requirements. We start with discovery and a written scope." },
+      { question: "Can I start with only one business process?", answer: "Yes. A focused first release is often a practical way to validate requirements before adding more modules." }
     ],
-    primaryKeyword: "business automation services",
-    secondaryKeywords: ["custom software development", "workflow automation", "CRM software development", "inventory management software"]
   }
 ];
 
