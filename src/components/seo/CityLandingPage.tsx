@@ -77,6 +77,12 @@ export function CityLandingPage({ city }: { city: CityPageContent }) {
               >
                 Website development services
               </Link>
+              <Link
+                href="/services/seo-optimization"
+                className="rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 hover:border-blue-300"
+              >
+                Local SEO services
+              </Link>
             </div>
           </div>
         </section>
@@ -100,9 +106,25 @@ export function CityLandingPage({ city }: { city: CityPageContent }) {
                   ))}
                 </ul>
               </section>
+              <section>
+                <h2 className="text-2xl font-bold text-slate-900">{city.workflowTitle}</h2>
+                <p className="mt-2 text-sm text-slate-500">
+                  An illustrative workflow, not a claim about a completed local client project.
+                </p>
+                <ol className="mt-5 grid gap-3">
+                  {city.workflowSteps.map((step, index) => (
+                    <li key={step} className="flex gap-4 rounded-xl border border-slate-200 bg-white p-4">
+                      <span className="font-bold text-blue-700" aria-hidden="true">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <span className="leading-relaxed text-slate-700">{step}</span>
+                    </li>
+                  ))}
+                </ol>
+              </section>
               <section className="rounded-2xl border border-blue-100 bg-blue-50/60 p-6">
                 <h2 className="text-xl font-bold text-slate-900">
-                  Relevant portfolio example: {city.proofProject}
+                  Related portfolio example: {city.proofProject}
                 </h2>
                 <p className="mt-3 leading-relaxed text-slate-700">{city.proofDetail}</p>
                 <Link href="/#portfolio" className="mt-4 inline-flex font-semibold text-blue-700 hover:text-blue-900">

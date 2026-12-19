@@ -47,7 +47,7 @@ export const faqData: FAQItem[] = [
     id: "monthly-seo",
     question: "Do you offer local SEO in Varanasi and other Eastern UP cities?",
     answer:
-      "Yes. Monthly local SEO can cover technical checks, service-page improvements, locally relevant content, Google Business Profile support when eligible, and search performance reporting. We serve businesses in Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur; rankings and timing are never guaranteed."
+      "Yes. Monthly local SEO can cover technical checks, service-page improvements, locally relevant content, Google Business Profile setup and optimization for businesses that meet Google's eligibility rules, and search performance reporting. We serve businesses in Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur; rankings and timing are never guaranteed."
   },
   {
     id: "ownership-source-code",

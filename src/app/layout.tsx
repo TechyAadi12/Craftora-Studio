@@ -41,7 +41,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Web Development & Local SEO in Eastern Uttar Pradesh | ZORVANI Digital",
+    default: "Website Development & SEO in Purvanchal | ZORVANI",
     template: "%s | ZORVANI Digital"
   },
   description: siteConfig.description,
@@ -57,12 +57,13 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     siteName: siteConfig.name,
-    title: "Web Development & Local SEO in Eastern Uttar Pradesh",
-    description: siteConfig.description
+    title: "Website Development & SEO in Purvanchal | ZORVANI Digital",
+    description: siteConfig.description,
+    url: siteConfig.url
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web Development & Local SEO in Eastern Uttar Pradesh",
+    title: "Website Development & SEO in Purvanchal | ZORVANI",
     description: siteConfig.description
   },
   robots: {

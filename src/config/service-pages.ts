@@ -6,6 +6,8 @@ export interface ServicePageContent {
   description: string;
   h1: string;
   intro: string;
+  audience: string[];
+  proof: string;
   problems: string[];
   benefits: string[];
   process: Array<{ title: string; description: string }>;
@@ -16,12 +18,19 @@ export interface ServicePageContent {
 export const servicePages: ServicePageContent[] = [
   {
     slug: "website-development",
-    title: "Website Development in Eastern Uttar Pradesh",
+    title: "Website Development in Purvanchal",
     description:
-      "Get a fast, mobile-friendly business website from ZORVANI Digital. Website design and development for Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur.",
+      "Website development for Purvanchal businesses, with mobile-friendly design, clear enquiries, search-ready structure, and a documented handover.",
     h1: "Website Development for Purvanchal Businesses",
     intro:
       "We create responsive business websites that explain your offer, build trust, and make it easy to call or enquire. From Varanasi hospitality and textile businesses to schools and retailers in Ballia, each project is planned around its customers and day-to-day needs.",
+    audience: [
+      "Local service providers that need clear service, location, hours, and enquiry information.",
+      "Retailers and suppliers that want a browsable catalogue and a direct product or quote enquiry path.",
+      "Hospitality, education, and tourism businesses that need mobile-friendly information and booking or admissions enquiries."
+    ],
+    proof:
+      "Selected builds include G India Mart's B2B catalogue, Rudransh Tours & Travel's package browsing, and Pandey Auto Centre's parts catalogue. These describe delivered website features, not independently measured commercial results.",
     problems: [
       "Customers cannot quickly find your services, location, hours, or contact details.",
       "Your current website is difficult to use on mobile or has become outdated.",
@@ -54,12 +63,19 @@ export const servicePages: ServicePageContent[] = [
   },
   {
     slug: "seo-optimization",
-    title: "Local SEO Optimization in Purvanchal",
+    title: "SEO Services in Purvanchal",
     description:
-      "Improve local search visibility with technical SEO, useful city-focused content, and Google Business Profile support for Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur.",
+      "Technical and local SEO for businesses across Purvanchal, with prioritized improvements, useful location content, and search performance reporting.",
     h1: "Local SEO for Businesses Across Purvanchal",
     intro:
       "Our SEO work helps local customers understand what you offer and where you serve. We review crawlability, page quality, and local discovery signals, then prioritize practical improvements without promising fixed rankings.",
+    audience: [
+      "Businesses with useful services but unclear, duplicated, or incomplete website content.",
+      "Local teams that need technical indexing fixes and a prioritized on-page improvement plan.",
+      "Eligible local businesses that want accurate profile information and clearer service-area content."
+    ],
+    proof:
+      "We do not publish ranking or lead claims without client-authorized Search Console or analytics evidence. SEO engagements can include a baseline review and agreed reporting so progress is measured against first-party data.",
     problems: [
       "Local customers do not find the right service page in search.",
       "Your website has thin, duplicated, or unclear service information.",
@@ -86,18 +102,25 @@ export const servicePages: ServicePageContent[] = [
     faqs: [
       { question: "Can SEO bring customers from my city?", answer: "Local SEO can improve relevance and discovery for city-based searches, but rankings and enquiries depend on competition, business details, and ongoing work." },
       { question: "How soon should I expect SEO results?", answer: "There is no guaranteed timeline. Changes may take weeks or months to be reflected, depending on competition, site history, and search engine crawling." },
-      { question: "Do you work on Google Business Profiles?", answer: "Yes, we can help eligible businesses review and improve their Google Business Profile information and local content." },
+      { question: "Do you work on Google Business Profiles?", answer: "Yes. We provide setup and optimization for businesses that meet Google's eligibility rules. An online-only business that is not eligible should not create a profile." },
       { question: "What is included in monthly SEO?", answer: "Scope can include technical checks, page optimization, local content planning, Search Console review, and a monthly progress summary." }
     ],
   },
   {
     slug: "social-media-management",
-    title: "Social Media Management in Eastern Uttar Pradesh",
+    title: "Social Media Management",
     description:
-      "Plan consistent, locally relevant social media content with ZORVANI Digital. Strategy, creative production, publishing, and reporting for Purvanchal businesses.",
+      "Social media planning, branded content, publishing coordination, and reporting for businesses across Purvanchal.",
     h1: "Social Media Management for Local Businesses",
     intro:
       "We help local businesses maintain a clear and consistent presence on the social platforms their customers use. Content plans can spotlight seasonal offers, products, services, and useful updates without relying on generic posting templates.",
+    audience: [
+      "Small teams that need a realistic publishing calendar and a consistent review process.",
+      "Businesses that want branded product, service, and seasonal content for selected social channels.",
+      "Owners who need regular reporting tied to agreed audience and enquiry indicators."
+    ],
+    proof:
+      "The current portfolio does not include a client-approved social campaign case study or verified campaign metrics. We agree on channels, content scope, approvals, and reporting before work begins.",
     problems: [
       "Social updates are irregular and do not support a clear business goal.",
       "Product or service posts lack a consistent visual identity.",
@@ -130,12 +153,19 @@ export const servicePages: ServicePageContent[] = [
   },
   {
     slug: "business-software-solutions",
-    title: "Business Software Solutions in Purvanchal",
+    title: "Business Software Solutions",
     description:
-      "Custom business software for billing, inventory, CRM, and reporting. ZORVANI Digital helps Purvanchal businesses replace repetitive manual workflows with practical tools.",
+      "Custom billing, inventory, CRM, and reporting tools scoped around the workflows of businesses across Purvanchal.",
     h1: "Business Software Built Around Your Workflows",
     intro:
       "We design lightweight business applications around the way your team actually works. For traders and retailers, that can mean clearer stock and billing workflows; for service teams, it may mean a simple lead tracker or operational dashboard.",
+    audience: [
+      "Retailers and traders who need a clearer stock, sales, or billing workflow.",
+      "Service teams that want to organize enquiries, follow-ups, and customer records.",
+      "Owners who need an operational dashboard built around agreed data and business rules."
+    ],
+    proof:
+      "Moneta and Daylight are ZORVANI in-house demo applications, not client deployments. They illustrate dashboard and workflow patterns; they are not evidence of client business results.",
     problems: [
       "Stock, billing, and customer information is spread across disconnected tools.",
       "Manual entry creates duplicate work and avoidable mistakes.",

@@ -38,7 +38,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
           </span>
           <span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-1 rounded-full bg-slate-900/80 backdrop-blur-md text-emerald-300 border border-white/15 shrink-0">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" aria-hidden="true" />
-            Live
+            {project.isInHouseDemo ? "In-house demo" : "Live preview"}
           </span>
         </div>
 
@@ -61,15 +61,15 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
 
           <dl className="mb-5 grid gap-2 rounded-xl bg-slate-50 p-3 text-xs leading-relaxed">
             <div>
-              <dt className="inline font-bold text-slate-800">Client Market: </dt>
+              <dt className="inline font-bold text-slate-800">Project context: </dt>
               <dd className="inline text-slate-600">{project.clientMarket}</dd>
             </div>
             <div>
-              <dt className="inline font-bold text-slate-800">Core problem solved: </dt>
+              <dt className="inline font-bold text-slate-800">Problem addressed: </dt>
               <dd className="inline text-slate-600">{project.coreProblem}</dd>
             </div>
             <div>
-              <dt className="inline font-bold text-slate-800">Key outcome: </dt>
+              <dt className="inline font-bold text-slate-800">Build scope (not a measured business result): </dt>
               <dd className="inline text-slate-600">{project.keyOutcome}</dd>
             </div>
           </dl>

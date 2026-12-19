@@ -3,8 +3,8 @@ export const siteConfig = {
   shortName: "ZORVANI",
   tagline: "Build. Elevate. Evolve.",
   description:
-    "ZORVANI Digital builds websites, improves local search visibility, manages social media, and develops practical business software for businesses in Varanasi, Gorakhpur, Prayagraj, Ballia, Ghazipur, and across India.",
-  url: "https://zorvanidigital.info",
+    "ZORVANI Digital builds business websites, improves SEO and develops custom software for businesses across Varanasi, Ballia and Eastern UP.",
+  url: "https://www.zorvanidigital.info",
   whatsappNumber: "919621082164",
   displayPhone: "+91 96210 82164",
   telHref: "tel:+919621082164",

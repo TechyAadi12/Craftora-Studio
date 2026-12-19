@@ -21,15 +21,16 @@ export async function generateMetadata({
   const { slug } = await params;
   const page = getServicePage(slug);
   if (!page) return {};
+  const canonicalUrl = `${siteConfig.url}/services/${page.slug}`;
 
   return {
     title: page.title,
     description: page.description,
-    alternates: { canonical: `/services/${page.slug}` },
+    alternates: { canonical: canonicalUrl },
     openGraph: {
       title: `${page.title} | ZORVANI Digital`,
       description: page.description,
-      url: `/services/${page.slug}`,
+      url: canonicalUrl,
       type: "website"
     },
     twitter: {
@@ -130,6 +131,17 @@ export default async function ServiceDetailPage({
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-12">
               <section>
+                <h2 className="text-3xl font-bold text-slate-900">Who this service is for</h2>
+                <ul className="mt-6 grid gap-3">
+                  {page.audience.map((item) => (
+                    <li key={item} className="rounded-xl border border-slate-200 bg-white p-4 text-slate-700">
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+
+              <section>
                 <h2 className="text-3xl font-bold text-slate-900">Problems We Solve</h2>
                 <ul className="mt-6 grid gap-3">
                   {page.problems.map((problem) => (
@@ -168,6 +180,14 @@ export default async function ServiceDetailPage({
                     </li>
                   ))}
                 </ol>
+              </section>
+
+              <section className="rounded-2xl border border-blue-100 bg-blue-50/60 p-6">
+                <h2 className="text-2xl font-bold text-slate-900">Proof and relevant work</h2>
+                <p className="mt-3 leading-relaxed text-slate-700">{page.proof}</p>
+                <Link href="/#portfolio" className="mt-4 inline-flex font-semibold text-blue-700 hover:text-blue-900">
+                  Explore selected project examples
+                </Link>
               </section>
             </div>
 

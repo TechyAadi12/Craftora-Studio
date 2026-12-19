@@ -65,11 +65,12 @@ export const projectsData: ProjectItem[] = [
   {
     id: "moneta-expense-tracker",
     name: "Moneta – Expense Tracker",
+    isInHouseDemo: true,
     category: "SaaS / Personal Finance Management",
     filterTags: ["SaaS Applications"],
     description:
       "A proprietary SaaS and custom web application build demonstrating ZORVANI Digital's dashboard engineering, TypeScript architecture, and workflow automation through transaction entry, expense categories, and personal finance summaries.",
-    clientMarket: "Proprietary SaaS | Personal finance application",
+    clientMarket: "ZORVANI in-house demo | Personal finance application",
     coreProblem: "People needed a straightforward workflow for recording transactions and reviewing spending in one dashboard.",
     keyOutcome: "A TypeScript-enabled dashboard experience connecting transaction workflows with readable expense summaries.",
     liveUrl: "https://moneta-expense-tracker-chi.vercel.app/",
@@ -119,11 +120,12 @@ export const projectsData: ProjectItem[] = [
   {
     id: "daylight-daily-planner",
     name: "Daylight – Daily Planner & To-Do",
+    isInHouseDemo: true,
     category: "SaaS / Productivity & Task Management",
     filterTags: ["SaaS Applications"],
     description:
       "A proprietary SaaS and custom web application build demonstrating ZORVANI Digital's dashboard engineering, TypeScript architecture, and workflow automation through task planning, scheduling, and completion tracking.",
-    clientMarket: "Proprietary SaaS | Productivity and task planning",
+    clientMarket: "ZORVANI in-house demo | Productivity and task planning",
     coreProblem: "A daily planning workflow needed a clear place to prioritize tasks, schedule activities, and track completion.",
     keyOutcome: "A structured task dashboard that connects planning, prioritization, and completion workflows across devices.",
     liveUrl: "https://daylight-to-do.vercel.app/",

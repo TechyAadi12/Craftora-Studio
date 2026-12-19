@@ -59,6 +59,10 @@ export const Portfolio: React.FC = () => {
               sectors. Each project demonstrates practical UX, maintainable technology, and clear
               customer inquiry journeys.
             </p>
+            <p className="mt-3 text-sm text-slate-500">
+              Moneta and Daylight are in-house demos. Project details describe build scope; no
+              independently measured business results are claimed here.
+            </p>
           </FadeUp>
 
           {/* Category Filters */}

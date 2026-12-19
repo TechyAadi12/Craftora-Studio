@@ -4,12 +4,20 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { EnquiryProvider } from "@/context/EnquiryContext";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
+import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Learn how ZORVANI Digital handles enquiry information, WhatsApp communication, analytics, and website data.",
-  alternates: { canonical: "/privacy-policy" },
+    "Read how ZORVANI Digital handles website enquiries, WhatsApp communication, analytics, and personal information.",
+  alternates: { canonical: `${siteConfig.url}/privacy-policy` },
+  openGraph: {
+    title: "Privacy Policy | ZORVANI Digital",
+    description:
+      "Read how ZORVANI Digital handles website enquiries, WhatsApp communication, analytics, and personal information.",
+    url: `${siteConfig.url}/privacy-policy`,
+    type: "website"
+  },
   robots: { index: true, follow: true }
 };
 

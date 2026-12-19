@@ -50,7 +50,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
                 {project.category}
               </span>
               <span className="text-[11px] font-medium text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
-                Live Project
+                {project.isInHouseDemo ? "In-house demo" : "Portfolio example"}
               </span>
             </div>
             <h3 id="project-modal-title" className="text-lg sm:text-xl font-bold text-slate-900">
@@ -170,6 +170,20 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
               <p className="text-xs text-slate-500 leading-relaxed mb-4">
                 {project.architectureSummary}
               </p>
+              <dl className="mb-4 space-y-3 text-sm leading-relaxed">
+                <div>
+                  <dt className="font-semibold text-slate-800">Project context</dt>
+                  <dd className="text-slate-600">{project.clientMarket}</dd>
+                </div>
+                <div>
+                  <dt className="font-semibold text-slate-800">Problem addressed</dt>
+                  <dd className="text-slate-600">{project.coreProblem}</dd>
+                </div>
+                <div>
+                  <dt className="font-semibold text-slate-800">Build scope (not a measured business result)</dt>
+                  <dd className="text-slate-600">{project.keyOutcome}</dd>
+                </div>
+              </dl>
               <div className="flex flex-wrap gap-1.5">
                 {project.technologies.map((tech, idx) => (
                   <span

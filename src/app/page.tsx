@@ -11,9 +11,23 @@ import { FAQ } from "@/components/sections/FAQ";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import Link from "next/link";
 import { faqData } from "@/config/content";
+import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/" }
+  title: { absolute: "Website Development & SEO in Purvanchal | ZORVANI" },
+  description: siteConfig.description,
+  alternates: { canonical: siteConfig.url },
+  openGraph: {
+    title: "Website Development & SEO in Purvanchal | ZORVANI",
+    description: siteConfig.description,
+    url: siteConfig.url,
+    type: "website"
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Website Development & SEO in Purvanchal | ZORVANI",
+    description: siteConfig.description
+  }
 };
 
 export default function Home() {

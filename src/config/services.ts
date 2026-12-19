@@ -35,7 +35,7 @@ export const servicesData: ServiceItem[] = [
       "Local SEO & Geo-Targeted Visibility",
       "Comprehensive Keyword Research & Intent Mapping",
       "Competitor Benchmarking & Gap Analysis",
-      "Google Business Profile Setup & Optimization",
+      "Google Business Profile setup and optimization for businesses that meet Google's eligibility rules",
       "Structured Schema Markup Implementation"
     ],
     technologies: ["Google Search Console", "Schema.org", "Lighthouse", "Core Web Vitals", "Semantic SEO"],

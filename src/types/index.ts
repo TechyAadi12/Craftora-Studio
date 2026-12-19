@@ -19,6 +19,7 @@ export type ProjectFilterCategory =
 export interface ProjectItem {
   id: string;
   name: string;
+  isInHouseDemo?: boolean;
   category: string;
   filterTags: Array<Exclude<ProjectFilterCategory, "All">>;
   description: string;

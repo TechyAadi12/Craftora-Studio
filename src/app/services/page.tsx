@@ -5,17 +5,18 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { EnquiryProvider } from "@/context/EnquiryContext";
 import { servicesData } from "@/config/services";
+import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Digital Services",
   description:
-    "Explore website development, local SEO, social media management, and business software services for businesses in Eastern Uttar Pradesh.",
-  alternates: { canonical: "/services" },
+    "Explore website development, local SEO, social media management, and custom software services for businesses across Purvanchal.",
+  alternates: { canonical: `${siteConfig.url}/services` },
   openGraph: {
     title: "Digital Services | ZORVANI Digital",
     description:
       "Website development, local SEO, social media management, and custom business software across Purvanchal.",
-    url: "/services",
+    url: `${siteConfig.url}/services`,
     type: "website"
   }
 };

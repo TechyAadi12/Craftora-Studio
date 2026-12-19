@@ -4,12 +4,20 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { EnquiryProvider } from "@/context/EnquiryContext";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
+import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "Review the service scope, ownership, payment, and project terms applicable to ZORVANI Digital engagements.",
-  alternates: { canonical: "/terms" },
+    "Review project scope, payments, delivery, ownership, and website-use terms for ZORVANI Digital engagements.",
+  alternates: { canonical: `${siteConfig.url}/terms` },
+  openGraph: {
+    title: "Terms & Conditions | ZORVANI Digital",
+    description:
+      "Review project scope, payments, delivery, ownership, and website-use terms for ZORVANI Digital engagements.",
+    url: `${siteConfig.url}/terms`,
+    type: "website"
+  },
   robots: { index: true, follow: true }
 };
 
