@@ -128,9 +128,18 @@ export const Footer: React.FC = () => {
                   <span>WhatsApp: {siteConfig.displayPhone}</span>
                 </a>
               </li>
-              <li className="flex items-start gap-2.5 text-slate-400">
-                <MapPin className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
-                <span>{siteConfig.location}</span>
+              <li>
+                <address className="not-italic">
+                  <div className="flex items-start gap-2.5 text-slate-400">
+                    <MapPin className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
+                    <span>{siteConfig.location}</span>
+                  </div>
+                  <p className="ml-6 mt-1 text-xs text-slate-500">
+                    <a href={siteConfig.telHref} className="hover:text-white">{siteConfig.displayPhone}</a>
+                    {" · "}
+                    <a href={`mailto:${siteConfig.email}`} className="hover:text-white">{siteConfig.email}</a>
+                  </p>
+                </address>
               </li>
             </ul>
 

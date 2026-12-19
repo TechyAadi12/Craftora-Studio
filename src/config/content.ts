@@ -5,61 +5,61 @@ export const faqData: FAQItem[] = [
     id: "services-provided",
     question: "What services does ZORVANI Digital provide?",
     answer:
-      "ZORVANI Digital provides four core digital services: website development for businesses, ecommerce stores and applications; technical and local SEO; social media strategy and management; and custom business software solutions for automation, CRM, inventory and operational reporting."
+      "ZORVANI Digital provides website development, local SEO, social media management, and custom business software. We work with businesses in Eastern Uttar Pradesh, including Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur, on projects planned around their services and customers."
   },
   {
     id: "india-cities",
     question: "Which cities in Uttar Pradesh do you serve?",
     answer:
-      "Our Phase 1 local focus is Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur. We also discuss suitable projects with businesses elsewhere in India."
+      "Our local service focus includes Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur in Eastern Uttar Pradesh. We can discuss suitable website, SEO, social media, and software projects with businesses in other parts of India as well."
   },
   {
     id: "website-cost",
-    question: "How much does website development cost?",
+    question: "What is the cost of a Next.js business website?",
     answer:
-      "Our pricing is transparent and project-based depending on your scope, requirements, and features. A standard single-page landing or professional business showcase generally starts within accessible tiers, while extensive ecommerce portals or bespoke business software are scoped individually based on complexity. Share your requirements through our enquiry form to receive a structured quote."
+      "A focused Next.js business website starts around ₹8,000, with multi-page sites commonly scoped from ₹15,000 depending on content, design, and features. Ecommerce and custom software need a tailored estimate. We provide a written scope and quote for businesses in Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur before work begins."
   },
   {
     id: "development-time",
-    question: "How long does website development take?",
+    question: "How long does a website project take?",
     answer:
-      "Typical delivery timelines range from 5 to 10 working days for focused business websites and landing pages. Comprehensive multi-page ecommerce solutions and bespoke operational software normally take between 2 to 4 weeks depending on the required feature set, feedback iterations, and integrations."
+      "A focused landing page or small business website usually takes 5–10 working days after the scope and content are ready. Larger ecommerce sites and custom software often take 2–4 weeks or longer, depending on features, integrations, and review time. We agree on milestones with each Eastern Uttar Pradesh client."
   },
   {
     id: "website-maintenance",
     question: "Do you provide website maintenance?",
     answer:
-      "Yes. We offer reliable ongoing maintenance packages that cover speed monitoring, security patches, regular content refreshes, framework updates, uptime assurance, and technical assistance so your digital presence remains flawless."
+      "Yes. Maintenance can include dependency and security updates, backups where configured, uptime checks, content changes, and technical troubleshooting. The exact support schedule is agreed in advance; hosting and third-party fees are separate unless included in the written plan."
   },
   {
     id: "custom-software",
-    question: "Do you develop customized business software?",
+    question: "Can you build custom billing, inventory, or CRM software?",
     answer:
-      "Yes. If off-the-shelf software doesn't fit your daily operations, we engineer bespoke web-based business applications, including inventory control boards, GST billing tools, CRM lead trackers, and custom administrative dashboards designed precisely around your workflows."
+      "Yes. We can scope inventory tools, GST billing workflows, CRM lead tracking, and operational dashboards around your team's process. For Ballia and Ghazipur traders or businesses elsewhere in Eastern Uttar Pradesh, statutory tax rules should be confirmed with your accountant before a billing system goes live."
   },
   {
     id: "payment-process",
     question: "How does your project payment process work?",
     answer:
-      "We follow a milestone-based structure designed to protect both parties: an initial upfront commitment deposit to initiate discovery and architecture, intermediate milestone verification upon UI/demo completion, and the final payment upon successful delivery, testing, and deployment."
+      "Payment terms are set in the written proposal and are typically divided into agreed project milestones, such as project start, design or working demo, and final delivery. Scope, payment amounts, and acceptance steps are confirmed with you before development begins."
   },
   {
     id: "monthly-seo",
-    question: "Do you offer monthly SEO services?",
+    question: "Do you offer local SEO in Varanasi and other Eastern UP cities?",
     answer:
-      "Yes, we provide recurring monthly SEO management that covers continuous technical health checks, search query tracking, competitor benchmarking, on-page content optimization, local citation management, and monthly performance reporting."
+      "Yes. Monthly local SEO can cover technical checks, service-page improvements, locally relevant content, Google Business Profile support when eligible, and search performance reporting. We serve businesses in Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur; rankings and timing are never guaranteed."
   },
   {
     id: "ownership-source-code",
     question: "Will I own my website and source code?",
     answer:
-      "Yes, 100%. Upon project completion and final milestone clearance, complete ownership of the source code, design assets, and digital credentials is fully handed over to you. We believe in complete transparency and zero vendor lock-in."
+      "Yes. After the agreed project payments are complete, you receive 100% ownership of the custom source code and project-specific deliverables covered by the agreement. Third-party fonts, libraries, hosting, and subscriptions remain subject to their own licences and terms."
   },
   {
     id: "start-project",
-    question: "How can I start a project?",
+    question: "How can I start a website or SEO project?",
     answer:
-      "Getting started is simple: choose your required service on this page or fill out the enquiry form with your project details and budget. Clicking 'Send Enquiry on WhatsApp' will connect you directly with our team with your project brief prefilled for an immediate, personalized consultation."
+      "Share your business, city, goals, approximate budget, and desired launch date through the enquiry form or WhatsApp. We will clarify the requirements and prepare a proposed scope for your website, SEO, social media, or software project in Varanasi, Gorakhpur, Prayagraj, Ballia, Ghazipur, or elsewhere in India."
   }
 ];
 

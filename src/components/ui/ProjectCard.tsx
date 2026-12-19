@@ -59,6 +59,21 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
             {project.description}
           </p>
 
+          <dl className="mb-5 grid gap-2 rounded-xl bg-slate-50 p-3 text-xs leading-relaxed">
+            <div>
+              <dt className="inline font-bold text-slate-800">Client Market: </dt>
+              <dd className="inline text-slate-600">{project.clientMarket}</dd>
+            </div>
+            <div>
+              <dt className="inline font-bold text-slate-800">Core problem solved: </dt>
+              <dd className="inline text-slate-600">{project.coreProblem}</dd>
+            </div>
+            <div>
+              <dt className="inline font-bold text-slate-800">Key outcome: </dt>
+              <dd className="inline text-slate-600">{project.keyOutcome}</dd>
+            </div>
+          </dl>
+
           {/* Technologies */}
           <div className="flex flex-wrap gap-1.5 mb-5">
             {project.technologies.map((tech, idx) => (

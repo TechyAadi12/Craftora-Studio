@@ -22,6 +22,9 @@ export interface ProjectItem {
   category: string;
   filterTags: Array<Exclude<ProjectFilterCategory, "All">>;
   description: string;
+  clientMarket: string;
+  coreProblem: string;
+  keyOutcome: string;
   liveUrl: string;
   displayUrl: string;
   architectureSummary: string;

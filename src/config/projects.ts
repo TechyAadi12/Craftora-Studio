@@ -14,7 +14,10 @@ export const projectsData: ProjectItem[] = [
     category: "E-commerce / Business Website",
     filterTags: ["Business Websites", "E-commerce"],
     description:
-      "A professional business website developed to establish a strong digital presence for a sand supply business. It showcases available products and services, communicates business information, builds customer trust, and provides convenient ways for potential customers to make inquiries.",
+      "A B2B construction and sand supply catalogue built to help regional buyers review available materials, understand the supplier, and request bulk quotes directly through WhatsApp.",
+    clientMarket: "Construction and sand supply | Regional B2B buyers",
+    coreProblem: "Bulk buyers needed a clear way to discover materials and verify supplier information before enquiring.",
+    keyOutcome: "A structured product catalogue with direct WhatsApp bulk-quote enquiries and clearer supplier information.",
     liveUrl: "https://www.gindiamart.store/",
     displayUrl: "gindiamart.store",
     architectureSummary:
@@ -38,7 +41,10 @@ export const projectsData: ProjectItem[] = [
     category: "Travel & Tourism / Business Website",
     filterTags: ["Business Websites"],
     description:
-      "A modern travel agency website designed to showcase domestic tour packages, customized vacation experiences, and transportation services. It provides visitors with essential travel information, an engaging browsing experience, and convenient options for booking inquiries.",
+      "A domestic tour discovery site for travelers in Uttar Pradesh, with mobile-friendly package and itinerary browsing and a direct path to WhatsApp booking enquiries.",
+    clientMarket: "Domestic tourism | Uttar Pradesh travelers",
+    coreProblem: "Travelers needed to compare tour options and itinerary details easily on mobile before contacting the operator.",
+    keyOutcome: "Tour packages and trip information organized for mobile browsing, with direct WhatsApp booking leads.",
     liveUrl: "https://tarvel-agency.vercel.app/",
     displayUrl: "tarvel-agency.vercel.app",
     architectureSummary:
@@ -62,7 +68,10 @@ export const projectsData: ProjectItem[] = [
     category: "SaaS / Personal Finance Management",
     filterTags: ["SaaS Applications"],
     description:
-      "A personal finance management application designed to simplify everyday financial tracking. It enables users to record transactions, categorize expenses, monitor spending patterns, review financial activity, and gain better control over their budgets through an organized dashboard.",
+      "A proprietary SaaS and custom web application build demonstrating ZORVANI Digital's dashboard engineering, TypeScript architecture, and workflow automation through transaction entry, expense categories, and personal finance summaries.",
+    clientMarket: "Proprietary SaaS | Personal finance application",
+    coreProblem: "People needed a straightforward workflow for recording transactions and reviewing spending in one dashboard.",
+    keyOutcome: "A TypeScript-enabled dashboard experience connecting transaction workflows with readable expense summaries.",
     liveUrl: "https://moneta-expense-tracker-chi.vercel.app/",
     displayUrl: "moneta-expense-tracker-chi.vercel.app",
     architectureSummary:
@@ -86,7 +95,10 @@ export const projectsData: ProjectItem[] = [
     category: "Automotive / E-commerce & Business Website",
     filterTags: ["Business Websites", "E-commerce"],
     description:
-      "A dedicated automotive business website developed to showcase a wide range of automobile spare parts and accessories. It strengthens the business's online presence, presents product offerings, communicates essential business information, and helps customers discover and connect with the retailer.",
+      "A Bansdih, Ballia automotive catalogue for two-wheeler spare parts and accessories, helping local riders and mechanics browse product categories and ask about availability directly.",
+    clientMarket: "Bansdih, Ballia | Two-wheeler parts and automotive retail",
+    coreProblem: "Local riders and mechanics needed a clearer way to find parts categories and quickly check availability with the retailer.",
+    keyOutcome: "Organized parts discovery with an immediate customer enquiry path for product availability.",
     liveUrl: "https://pandey-auto-centre.vercel.app/",
     displayUrl: "pandey-auto-centre.vercel.app",
     architectureSummary:
@@ -110,7 +122,10 @@ export const projectsData: ProjectItem[] = [
     category: "SaaS / Productivity & Task Management",
     filterTags: ["SaaS Applications"],
     description:
-      "A modern productivity and task management application designed to help users organize their daily routines efficiently. It provides tools for managing tasks, scheduling activities, tracking completion, prioritizing responsibilities, and maintaining a structured approach to everyday productivity.",
+      "A proprietary SaaS and custom web application build demonstrating ZORVANI Digital's dashboard engineering, TypeScript architecture, and workflow automation through task planning, scheduling, and completion tracking.",
+    clientMarket: "Proprietary SaaS | Productivity and task planning",
+    coreProblem: "A daily planning workflow needed a clear place to prioritize tasks, schedule activities, and track completion.",
+    keyOutcome: "A structured task dashboard that connects planning, prioritization, and completion workflows across devices.",
     liveUrl: "https://daylight-to-do.vercel.app/",
     displayUrl: "daylight-to-do.vercel.app",
     architectureSummary:

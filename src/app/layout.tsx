@@ -4,6 +4,16 @@ import Script from "next/script";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
 
+const sameAsProfiles = [
+  "https://www.instagram.com/zorvaniofficial_",
+  // TODO: Replace placeholder profiles with ZORVANI Digital's official URLs once published.
+  "https://linkedin.com",
+  "https://facebook.com",
+  "https://github.com",
+  "https://indiamart.com",
+  "https://clutch.co"
+];
+
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   variable: "--font-plus-jakarta",
@@ -90,15 +100,18 @@ export default function RootLayout({
               logo: `${siteConfig.url}/icon.svg`,
               telephone: "+91-96210-82164",
               email: siteConfig.email,
-              areaServed: [
-                "Varanasi",
-                "Gorakhpur",
-                "Prayagraj",
-                "Ballia",
-                "Ghazipur",
-                "Uttar Pradesh",
-                "India"
-              ],
+              address: {
+                "@type": "PostalAddress",
+                addressLocality: siteConfig.address.locality,
+                addressRegion: siteConfig.address.region,
+                postalCode: siteConfig.address.postalCode,
+                addressCountry: siteConfig.address.country
+              },
+                sameAs: sameAsProfiles,
+              areaServed: siteConfig.serviceCities.map((city) => ({
+                "@type": "City",
+                name: city
+              })),
               priceRange: "₹₹"
             }).replace(/</g, "\\u003c")
           }}

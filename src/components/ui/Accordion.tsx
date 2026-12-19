@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { FAQItem } from "@/types";
 import { ChevronDown } from "lucide-react";
 
@@ -11,7 +10,6 @@ interface AccordionProps {
 
 export const Accordion: React.FC<AccordionProps> = ({ items }) => {
   const [openId, setOpenId] = useState<string | null>(items[0]?.id || null);
-  const shouldReduceMotion = useReducedMotion();
 
   const toggleItem = (id: string) => {
     setOpenId((prev) => (prev === id ? null : id));
@@ -57,24 +55,21 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
               </button>
             </h3>
 
-            <AnimatePresence initial={false}>
-              {isOpen && (
-                <motion.div
-                  id={panelId}
-                  role="region"
-                  aria-labelledby={headingId}
-                  initial={shouldReduceMotion ? { opacity: 1 } : { height: 0, opacity: 0 }}
-                  animate={{ height: "auto", opacity: 1 }}
-                  exit={shouldReduceMotion ? { opacity: 0 } : { height: 0, opacity: 0 }}
-                  transition={{ duration: 0.22, ease: "easeOut" }}
-                  className="overflow-hidden"
-                >
-                  <div className="px-5 sm:px-6 pb-5 pt-1 text-slate-600 text-sm leading-relaxed border-t border-slate-100">
-                    <p>{item.answer}</p>
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
+            <div
+              id={panelId}
+              role="region"
+              aria-labelledby={headingId}
+              aria-hidden={!isOpen}
+              className={`grid transition-[grid-template-rows] duration-200 ease-out ${
+                isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+              }`}
+            >
+              <div className="min-h-0 overflow-hidden">
+                <div className="px-5 sm:px-6 pb-5 pt-1 text-slate-600 text-sm leading-relaxed border-t border-slate-100">
+                  <p>{item.answer}</p>
+                </div>
+              </div>
+            </div>
           </div>
         );
       })}

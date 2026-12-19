@@ -9,7 +9,14 @@ export const siteConfig = {
   displayPhone: "+91 96210 82164",
   telHref: "tel:+919621082164",
   email: "pandeyaadi3112@gmail.com",
-  location: "Purvanchal, Uttar Pradesh, India",
+  // TODO: Verify street-level address details before publishing more specific directions.
+  location: "Bansdih, Ballia, Uttar Pradesh 277202, India",
+  address: {
+    locality: "Bansdih, Ballia",
+    region: "Uttar Pradesh",
+    postalCode: "277202",
+    country: "IN"
+  },
   serviceCities: [
     "Varanasi",
     "Gorakhpur",
@@ -22,7 +29,7 @@ export const siteConfig = {
     gtmId: process.env.NEXT_PUBLIC_GTM_ID || ""
   },
   socialLinks: {
-    instagram: "",
+    instagram: "https://www.instagram.com/zorvaniofficial_",
     linkedin: "",
     github: ""
   },
