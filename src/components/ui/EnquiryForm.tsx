@@ -23,8 +23,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({ preselectedService }) 
     companyName: "",
     market: "",
     budget: siteConfig.budgetOptionsByCurrency.INR[1],
-    projectDescription: "",
-    preferredContact: siteConfig.preferredContactMethods[0]
+    projectDescription: ""
   });
 
   const [errors, setErrors] = useState<ValidationErrors>({});
@@ -307,35 +306,6 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({ preselectedService }) 
             </p>
           )}
         </div>
-
-        {/* Preferred Contact Method */}
-        <fieldset>
-          <legend className="block text-xs font-semibold text-slate-800 mb-2">
-            Preferred Contact Method
-          </legend>
-          <div className="flex flex-wrap gap-2.5">
-            {siteConfig.preferredContactMethods.map((method) => (
-              <label
-                key={method}
-                className={`flex items-center gap-2 px-4 py-2.5 rounded-xl border text-xs font-semibold cursor-pointer transition-all ${
-                  formData.preferredContact === method
-                    ? "bg-blue-50 border-blue-600 text-blue-700"
-                    : "bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
-                }`}
-              >
-                <input
-                  type="radio"
-                  name="preferredContact"
-                  value={method}
-                  checked={formData.preferredContact === method}
-                  onChange={handleChange}
-                  className="w-3.5 h-3.5 text-blue-600 focus:ring-blue-500"
-                />
-                <span>{method}</span>
-              </label>
-            ))}
-          </div>
-        </fieldset>
 
         {/* Submit Button */}
         <div className="pt-2">

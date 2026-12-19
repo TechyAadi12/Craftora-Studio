@@ -28,7 +28,6 @@ export function buildWhatsAppMessage(formData: EnquiryFormData): string {
     `Required Service: ${formData.service}\n` +
     `Estimated Budget: ${formData.budget}\n` +
     `Project Description: ${formData.projectDescription.trim()}\n\n` +
-    `Preferred Contact Method: ${formData.preferredContact}\n\n` +
     `I would like to discuss this project further.\n\n` +
     `Thank you!`
   );

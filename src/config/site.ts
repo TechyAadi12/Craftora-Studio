@@ -59,5 +59,4 @@ export const siteConfig = {
       "Not Decided Yet"
     ]
   },
-  preferredContactMethods: ["WhatsApp", "Phone Call", "Email"]
 };

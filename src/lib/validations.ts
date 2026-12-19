@@ -8,7 +8,6 @@ export interface ValidationErrors {
   budget?: string;
   market?: string;
   projectDescription?: string;
-  preferredContact?: string;
 }
 
 export function validateEnquiryForm(data: EnquiryFormData): {
@@ -47,10 +46,6 @@ export function validateEnquiryForm(data: EnquiryFormData): {
   if (!data.projectDescription || data.projectDescription.trim().length < 10) {
     errors.projectDescription =
       "Please provide a brief project overview (minimum 10 characters).";
-  }
-
-  if (!data.preferredContact || data.preferredContact.trim() === "") {
-    errors.preferredContact = "Please choose your preferred communication channel.";
   }
 
   return {

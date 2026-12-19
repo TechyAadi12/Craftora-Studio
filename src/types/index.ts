@@ -52,7 +52,6 @@ export interface EnquiryFormData {
   service: string;
   budget: string;
   projectDescription: string;
-  preferredContact: string;
 }
 
 export interface ProcessStep {
