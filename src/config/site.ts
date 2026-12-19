@@ -30,7 +30,7 @@ export const siteConfig = {
   },
   socialLinks: {
     instagram: "https://www.instagram.com/zorvaniofficial_",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/roshan-pandey-7a6254259/",
     github: ""
   },
   navLinks: [

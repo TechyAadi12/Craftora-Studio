@@ -162,6 +162,34 @@ export const Footer: React.FC = () => {
                 </a>
               )}
 
+              <a
+                href={whatsappDirectUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() =>
+                  trackEvent("whatsapp_click", {
+                    category: "conversion",
+                    label: "footer_whatsapp_icon"
+                  })
+                }
+                aria-label={`Message ZORVANI Digital on WhatsApp at ${siteConfig.displayPhone}`}
+                title="WhatsApp"
+                className="w-9 h-9 inline-flex items-center justify-center rounded-xl bg-slate-800/80 hover:bg-emerald-600 text-slate-300 hover:text-white border border-slate-700 hover:border-emerald-500 transition-all"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
+                  <path d="M20.52 3.48A11.87 11.87 0 0 0 12.08 0C5.5 0 .14 5.36.14 11.94c0 2.1.55 4.14 1.6 5.94L.05 24l6.27-1.64a11.9 11.9 0 0 0 5.75 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.5-8.41zM12.08 21.8h-.01a9.88 9.88 0 0 1-5.03-1.37l-.36-.21-3.72.98.99-3.63-.23-.37a9.89 9.89 0 1 1 8.36 4.6zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.41-1.49-.89-.79-1.49-1.77-1.67-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.59-.49-.51-.67-.52h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.08-.13-.27-.2-.57-.35z" />
+                </svg>
+              </a>
+
+              <a
+                href={siteConfig.telHref}
+                aria-label={`Call ZORVANI Digital at ${siteConfig.displayPhone}`}
+                title="Call"
+                className="w-9 h-9 inline-flex items-center justify-center rounded-xl bg-slate-800/80 hover:bg-blue-600 text-slate-300 hover:text-white border border-slate-700 hover:border-blue-500 transition-all"
+              >
+                <Phone className="w-4 h-4" aria-hidden="true" />
+              </a>
+
               {siteConfig.socialLinks.linkedin && (
                 <a
                   href={siteConfig.socialLinks.linkedin}
