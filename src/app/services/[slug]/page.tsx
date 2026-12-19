@@ -8,6 +8,10 @@ import { EnquiryProvider } from "@/context/EnquiryContext";
 import { getServiceItem, getServicePage, servicePages } from "@/config/service-pages";
 import { siteConfig } from "@/config/site";
 import { servicesData } from "@/config/services";
+import {
+  getServiceCityPagesForService,
+  getServiceCitySlug
+} from "@/config/service-city-pages";
 
 export function generateStaticParams() {
   return servicePages.map((page) => ({ slug: page.slug }));
@@ -258,6 +262,26 @@ export default async function ServiceDetailPage({
                 </Link>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="border-t border-slate-200 bg-slate-50 py-14">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-2xl font-bold text-slate-900">
+              {page.title} by city
+            </h2>
+            <ul className="mt-5 flex flex-wrap gap-3">
+              {getServiceCityPagesForService(page.slug).map((cityPage) => (
+                <li key={getServiceCitySlug(cityPage)}>
+                  <Link
+                    href={`/${getServiceCitySlug(cityPage)}`}
+                    className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 hover:border-blue-300 hover:text-blue-700"
+                  >
+                    {cityPage.city}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       </main>

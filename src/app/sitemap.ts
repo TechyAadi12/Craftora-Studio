@@ -1,7 +1,10 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
-import { cityPages } from "@/config/cities";
 import { servicesData } from "@/config/services";
+import {
+  getServiceCitySlug,
+  serviceCityPages
+} from "@/config/service-city-pages";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -23,8 +26,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.9
     })),
-    ...cityPages.map((city) => ({
-      url: `${siteConfig.url}/${city.slug}`,
+    ...serviceCityPages.map((page) => ({
+      url: `${siteConfig.url}/${getServiceCitySlug(page)}`,
       lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: 0.85

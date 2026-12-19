@@ -12,6 +12,11 @@ import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import Link from "next/link";
 import { faqData } from "@/config/content";
 import { siteConfig } from "@/config/site";
+import {
+  getServiceCityPagesForService,
+  getServiceCitySlug,
+  serviceCityServices
+} from "@/config/service-city-pages";
 
 export const metadata: Metadata = {
   title: { absolute: "Website Development & SEO in Purvanchal | ZORVANI" },
@@ -70,25 +75,30 @@ export default function Home() {
               Digital Solutions Across Purvanchal
             </h2>
             <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
-              Explore locally relevant website development and search optimization for businesses
-              in Varanasi, Gorakhpur, Prayagraj, Ballia, and Ghazipur, or choose a specialist service.
+              Explore focused service pages for businesses in Varanasi, Gorakhpur, Prayagraj, Ballia,
+              and Ghazipur. Each page covers a specific service and local business context.
             </p>
-            <h3 className="mt-8 text-xl font-bold text-slate-900">Cities We Serve</h3>
-            <ul className="mt-4 flex flex-wrap gap-3">
-              {[
-                ["Varanasi", "varanasi"],
-                ["Gorakhpur", "gorakhpur"],
-                ["Prayagraj", "prayagraj"],
-                ["Ballia", "ballia"],
-                ["Ghazipur", "ghazipur"]
-              ].map(([city, slug]) => (
-                <li key={slug}>
-                  <Link className="font-semibold text-blue-700 hover:text-blue-900" href={`/seo-website-development-${slug}`}>
-                    Website development and local SEO in {city}
-                  </Link>
-                </li>
+            <div className="mt-8 grid gap-8 sm:grid-cols-2">
+              {serviceCityServices.map((service) => (
+                <section key={service.slug}>
+                  <h3 className="text-xl font-bold text-slate-900">
+                    {service.name} by city
+                  </h3>
+                  <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-3">
+                    {getServiceCityPagesForService(service.slug).map((page) => (
+                      <li key={getServiceCitySlug(page)}>
+                        <Link
+                          className="font-semibold text-blue-700 hover:text-blue-900"
+                          href={`/${getServiceCitySlug(page)}`}
+                        >
+                          {page.city}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
               ))}
-            </ul>
+            </div>
             <h3 className="mt-8 text-xl font-bold text-slate-900">Explore Our Services</h3>
             <ul className="mt-4 flex flex-wrap gap-3">
               {[
