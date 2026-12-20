@@ -100,7 +100,7 @@ export const projectsData: ProjectItem[] = [
     clientMarket: "Bansdih, Ballia | Two-wheeler parts and automotive retail",
     coreProblem: "Local riders and mechanics needed a clearer way to find parts categories and quickly check availability with the retailer.",
     keyOutcome: "Organized parts discovery with an immediate customer enquiry path for product availability.",
-    liveUrl: "https://pandey-auto-centre.vercel.app/",
+    liveUrl: "https://pandey-auto-centre-ten.vercel.app/",
     displayUrl: "pandey-auto-centre.vercel.app",
     architectureSummary:
       "Designed to organize automotive spare parts and accessories clearly while making store contact and product discovery effortless for vehicle owners and mechanics.",
