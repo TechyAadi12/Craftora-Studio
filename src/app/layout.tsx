@@ -4,16 +4,6 @@ import Script from "next/script";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
 
-const sameAsProfiles = [
-  "https://www.instagram.com/zorvaniofficial_",
-  // TODO: Replace placeholder profiles with ZORVANI Digital's official URLs once published.
-  "https://linkedin.com",
-  "https://facebook.com",
-  "https://github.com",
-  "https://indiamart.com",
-  "https://clutch.co"
-];
-
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   variable: "--font-plus-jakarta",
@@ -108,7 +98,7 @@ export default function RootLayout({
                 postalCode: siteConfig.address.postalCode,
                 addressCountry: siteConfig.address.country
               },
-                sameAs: sameAsProfiles,
+              sameAs: [siteConfig.socialLinks.instagram],
               areaServed: siteConfig.serviceCities.map((city) => ({
                 "@type": "City",
                 name: city

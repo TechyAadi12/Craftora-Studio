@@ -18,6 +18,12 @@ export const metadata: Metadata = {
     url: `${siteConfig.url}/privacy-policy`,
     type: "website"
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy | ZORVANI Digital",
+    description:
+      "Read how ZORVANI Digital handles website enquiries, WhatsApp communication, analytics, and personal information."
+  },
   robots: { index: true, follow: true }
 };
 
