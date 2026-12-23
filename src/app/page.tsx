@@ -90,6 +90,7 @@ export default function Home() {
                         <Link
                           className="font-semibold text-blue-700 hover:text-blue-900"
                           href={`/${getServiceCitySlug(page)}`}
+                          scroll={false}
                         >
                           {page.city}
                         </Link>
@@ -108,7 +109,11 @@ export default function Home() {
                 ["Business Software Solutions", "business-software-solutions"]
               ].map(([label, slug]) => (
                 <li key={slug}>
-                  <Link className="font-semibold text-blue-700 hover:text-blue-900" href={`/services/${slug}`}>
+                  <Link
+                    className="font-semibold text-blue-700 hover:text-blue-900"
+                    href={`/services/${slug}`}
+                    scroll={false}
+                  >
                     {label}
                   </Link>
                 </li>

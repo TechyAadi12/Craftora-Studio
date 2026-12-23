@@ -84,6 +84,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, onSelectServi
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
         <Link
           href={`/services/${service.slug}`}
+          scroll={false}
           className="flex items-center justify-between px-4 py-3 rounded-xl bg-white text-slate-700 hover:text-blue-700 font-semibold text-sm border border-slate-200 hover:border-blue-300 transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
         >
           <span>View Service</span>
