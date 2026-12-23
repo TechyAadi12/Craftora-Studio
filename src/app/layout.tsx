@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, Manrope, Inter } from "next/font/google";
 import Script from "next/script";
 import { siteConfig } from "@/config/site";
+import { RouteScrollReset } from "@/components/layout/RouteScrollReset";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -79,6 +80,7 @@ export default function RootLayout({
       className={`${plusJakarta.variable} ${manrope.variable} ${inter.variable} scroll-smooth`}
     >
       <body className="min-h-screen flex flex-col bg-[#F8FAFC] text-[#111827] antialiased">
+        <RouteScrollReset />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
