@@ -78,6 +78,7 @@ export const Footer: React.FC = () => {
                 <li key={svc.id}>
                   <Link
                     href={`/services/${svc.slug}`}
+                    scroll={false}
                     className="text-slate-400 hover:text-white transition-colors inline-block py-0.5"
                   >
                     {svc.title}
@@ -235,12 +236,14 @@ export const Footer: React.FC = () => {
           <div className="flex flex-wrap items-center gap-5">
             <Link
               href="/privacy-policy"
+              scroll={false}
               className="hover:text-white transition-colors cursor-pointer"
             >
               Privacy Policy
             </Link>
             <Link
               href="/terms"
+              scroll={false}
               className="hover:text-white transition-colors cursor-pointer"
             >
               Terms &amp; Conditions
